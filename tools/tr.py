@@ -113,10 +113,26 @@ def merge(src):
             print("%s #%d %r\n    %s" % (where, i, en[:80], "; ".join(probs)))
             continue
         msgs[en] = text
+    # 中国語訳に無い文(source.json に出てこない)の訳。extra_ja.tsv はリポジトリに入れる
+    extra = os.path.join(HERE, "extra_ja.tsv")
+    nx = 0
+    if os.path.exists(extra):
+        for ln, line in enumerate(open(extra, encoding="utf-8").read().splitlines(), 1):
+            if not line.strip() or line.startswith("#"):
+                continue
+            en, _, text = line.partition("\t")
+            en, text = unesc(en), unesc(text)
+            probs = check(en, text) if text else ["no translation"]
+            if probs:
+                bad += 1
+                print("extra_ja.tsv:%d %r\n    %s" % (ln, en[:80], "; ".join(probs)))
+            elif en not in msgs:
+                msgs[en] = text
+                nx += 1
     doc = {"locale": "ja", "name": "日本語", "lines": len(msgs), "messages": msgs}
     with open(OUT, "w", encoding="utf-8", newline="\n") as f:
         json.dump(doc, f, ensure_ascii=False, indent=0)
-    print("%d / %d translated, %d rejected -> %s" % (len(msgs), len(ks), bad, os.path.normpath(OUT)))
+    print("%d / %d translated (+%d extra), %d rejected -> %s" % (len(msgs) - nx, len(ks), nx, bad, os.path.normpath(OUT)))
 
 
 def todo(src):

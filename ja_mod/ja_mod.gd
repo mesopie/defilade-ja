@@ -43,6 +43,9 @@ func _ready() -> void:
 		apply()
 	if OS.get_environment("JA_MOD_AUDIT") == "1":
 		L.audit = true
+	# 開発用: tools/tour.gd を ja_mod/ に写した時だけ、メニューを巡回して英語の残りを集める
+	if OS.get_environment("JA_MOD_TOUR") == "1" and FileAccess.file_exists(dir.path_join("tour.gd")):
+		add_child((load(dir.path_join("tour.gd")) as GDScript).new())
 	if OS.get_environment("JA_MOD_SELFTEST") == "1":
 		_selftest()
 

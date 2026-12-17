@@ -1,0 +1,38 @@
+# ゲーム同梱の中国語訳に無い(=source.json に出てこない)が、画面に英語で出ている文の訳。
+# 1行1件「英文<TAB>訳」。\n と \t はエスケープで書く。差し込み(%s %d)は英文と同じ順・同じ数。
+# 見つけ方: tools/tour.gd(メニュー巡回)か JA_MOD_AUDIT=1 で遊ぶと ja_mod/missing.txt に出る。
+# ゲームの文字差し込みは訳の型(%s %d)に当てはめて引かれるので、値入りで出た文は型にして書く。
+QUICK MATCH	クイックマッチ
+ALL GAMES	すべてのゲーム
+ANY GAME	どのゲームでも
+OTHER VERSIONS	ほかのバージョン
+PASSWORD	パスワード
+SHOW	表示
+SHOWN	表示する
+CONNECTION	接続
+Players on your version, standard rules, the nearest first.	同じバージョンのプレイヤーと、標準ルールで、近い人から。
+Your game: %s	あなたのゲーム: %s
+OLDER %s	古い %s
+NEWER %s	新しい %s
+They are on an older version (%s). You are on %s. They need to restart their game to update.	相手は古いバージョン(%s)です。あなたは %s です。相手がゲームを再起動して更新する必要があります。
+They are on a newer version (%s). You are on %s. You need to restart your game to update.	相手は新しいバージョン(%s)です。あなたは %s です。あなたがゲームを再起動して更新する必要があります。
+CO-OP   ·   %d of %d in   ·   password	協力プレイ   ·   %d / %d 人   ·   パスワード
+CO-OP   ·   %d of %d in	協力プレイ   ·   %d / %d 人
+PvP   ·   %d of %d in   ·   password	対戦   ·   %d / %d 人   ·   パスワード
+PvP   ·   %d of %d in	対戦   ·   %d / %d 人
+CO-OP   ·   %d in	協力プレイ   ·   %d 人
+PvP   ·   %d in	対戦   ·   %d 人
+REGULARS IN CAMOUFLAGE	迷彩服の正規軍
+REGULARS IN DIGITAL CAMOUFLAGE	デジタル迷彩の正規軍
+WITH THE 2A7V, APC AND M2A3	2A7V、装甲兵員輸送車、M2A3を擁する
+WITH THE T-90 AND BMP	T-90とBMPを擁する
+NO HEAVY GUNS OR ATGMS: MORTARS ONLY	重火器・対戦車ミサイルなし: 迫撃砲のみ
+NO TANKS, BMPS OR M2A3S: SIX VEHICLES	戦車・BMP・M2A3なし: 車両6両
+THE UH-60 IS THE ONLY AIRCRAFT	航空機はUH-60のみ
+CHOOSE A MAP	マップを選ぶ
+LANGUAGE	言語
+DISPLAY	画面
+REPORTS	レポート
+SPACE	スペース
+Took %d men	兵 %d 人を奪った
+Took %d man	兵 %d 人を奪った
