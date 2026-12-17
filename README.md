@@ -58,3 +58,7 @@ python -m ziglang cc -target x86_64-windows-gnu -O2 -shared -o libgodotsteam.win
 ```
 
 `proxy/gdextension_interface.h` は Godot Engine(MIT ライセンス)のものです。
+
+## ライセンス
+
+[LICENSE](LICENSE) を見てください。プログラムは MIT License です。翻訳は無料で自由に使えますが、原文は RBGames の著作物なので商用には使えません。
