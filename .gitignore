@@ -1,0 +1,5 @@
+tools/work/
+proxy/*.dll
+proxy/*.pdb
+proxy/*.lib
+ja_mod/missing.txt
