@@ -3,6 +3,8 @@
   python tr.py split <source.json> [size]   英文を番号付きで work/en_NNN.txt に切り出す
   python tr.py merge <source.json>          work/ja_NNN.txt を検証して ../ja_mod/ja.json にまとめる
   python tr.py todo  <source.json>          ja.json にまだ無い英文を work/todo.txt に出す(ゲーム更新後)
+  python tr.py extract <source.json>        ゲームから英文の一覧を書き出す(下の JA_MOD_EXTRACT と同じ)
+  python tr.py wiki <out.txt>               ゲーム内 Wiki で訳の無い行を書き出す(Wiki は中国語訳に無いので todo に出ない)
 
 source.json はゲーム同梱の中国語訳(キーがゲームの英文)。ja_mod.gd の抽出モードで取る:
   JA_MOD_EXTRACT=<出力先> Defilade.exe --headless
@@ -99,9 +101,15 @@ def load_ja():
 def merge(src):
     ks = keys(src)
     ja = load_ja()
-    msgs, bad = {}, 0
+    # 今の ja.json の訳を土台にして、work/ja_*.txt にある分だけ上書きする。
+    # work/ は git に入らないので、無い状態で merge しても訳が消えないようにする(2026-12-18)
+    old = json.load(open(OUT, encoding="utf-8"))["messages"] if os.path.exists(OUT) else {}
+    msgs, bad, kept = {}, 0, 0
     for i, en in enumerate(ks):
         if i not in ja:
+            if en in old:
+                msgs[en] = old[en]
+                kept += 1
             continue
         text, where = ja[i]
         # 前後の空白・改行は画面の並びに効くので英文のものをそのまま使う(訳には中身だけ書く)
@@ -113,10 +121,13 @@ def merge(src):
             print("%s #%d %r\n    %s" % (where, i, en[:80], "; ".join(probs)))
             continue
         msgs[en] = text
-    # 中国語訳に無い文(source.json に出てこない)の訳。extra_ja.tsv はリポジトリに入れる
-    extra = os.path.join(HERE, "extra_ja.tsv")
+    # 中国語訳に無い文(source.json に出てこない)の訳。どちらもリポジトリに入れる
+    #   extra_ja.tsv: 画面に出るが中国語訳に無い文 / wiki_ja.tsv: ゲーム内 Wiki の本文(2026-12-18〜)
     nx = 0
-    if os.path.exists(extra):
+    for name in ("extra_ja.tsv", "wiki_ja.tsv"):
+        extra = os.path.join(HERE, name)
+        if not os.path.exists(extra):
+            continue
         for ln, line in enumerate(open(extra, encoding="utf-8").read().splitlines(), 1):
             if not line.strip() or line.startswith("#"):
                 continue
@@ -125,14 +136,59 @@ def merge(src):
             probs = check(en, text) if text else ["no translation"]
             if probs:
                 bad += 1
-                print("extra_ja.tsv:%d %r\n    %s" % (ln, en[:80], "; ".join(probs)))
+                print("%s:%d %r\n    %s" % (name, ln, en[:80], "; ".join(probs)))
             elif en not in msgs:
                 msgs[en] = text
                 nx += 1
     doc = {"locale": "ja", "name": "日本語", "lines": len(msgs), "messages": msgs}
     with open(OUT, "w", encoding="utf-8", newline="\n") as f:
         json.dump(doc, f, ensure_ascii=False, indent=0)
-    print("%d / %d translated (+%d extra), %d rejected -> %s" % (len(msgs) - nx, len(ks), nx, bad, os.path.normpath(OUT)))
+    print("%d / %d translated (+%d extra, %d kept from ja.json), %d rejected -> %s" % (
+        len(msgs) - nx, len(ks), nx, kept, bad, os.path.normpath(OUT)))
+
+
+GAME = r"F:\SteamLibrary\steamapps\common\Defilade"
+
+
+def extract(src):
+    """ゲームを画面なしで起動し、同梱の中国語訳(=訳すべき英文の一覧)を src に書き出させる。
+    ja_mod がゲームに入っていること(install.ps1 済み)が前提。"""
+    import subprocess
+    os.makedirs(os.path.dirname(os.path.abspath(src)), exist_ok=True)
+    before = os.path.getmtime(src) if os.path.exists(src) else 0
+    env = dict(os.environ, JA_MOD_EXTRACT=os.path.abspath(src))
+    subprocess.run([os.path.join(GAME, "Defilade.exe"), "--headless"], cwd=GAME, env=env,
+                   capture_output=True, timeout=600)
+    if not os.path.exists(src) or os.path.getmtime(src) == before:
+        sys.exit("書き出されなかった。ja_mod が入っているか(install.ps1)、ゲームの場所 %s を確かめる" % GAME)
+    print(len(keys(src)), "keys ->", src)
+
+
+def wiki(out):
+    """ゲーム内 Wiki の全ページを画面なしで開き、訳の無いまま英語で出る行を out に「番号<TAB>英文」で書く。
+    Wiki の本文は中国語訳に無いので todo には出てこない。訳は wiki_ja.tsv に「英文<TAB>訳」で足す。
+    ja.json を書き換えた後は、ゲームの ja_mod/ に入れて(install.ps1)から流すこと。"""
+    import subprocess, tempfile
+    tour = os.path.join(GAME, "ja_mod", "tour.gd")
+    raw = os.path.join(tempfile.mkdtemp(), "wiki_raw.txt")
+    import shutil
+    shutil.copyfile(os.path.join(HERE, "wiki_scan.gd"), tour)
+    try:
+        env = dict(os.environ, JA_MOD_TOUR="1", JA_WIKI_OUT=raw)
+        subprocess.run([os.path.join(GAME, "Defilade.exe"), "--headless"], cwd=GAME, env=env,
+                       capture_output=True, timeout=600)
+    finally:
+        os.remove(tour)
+    if not os.path.exists(raw):
+        sys.exit("Wiki を読めなかった。ja_mod が入っているか(install.ps1)を確かめる")
+    # wiki_scan.gd は Godot の c_escape で書くので戻す
+    ce = {"n": "\n", "t": "\t", "\\": "\\", "'": "'", '"': '"', "r": "\r"}
+    lines = [re.sub(r"\\(.)", lambda m: ce.get(m.group(1), "\\" + m.group(1)), l.split("\t", 1)[1])
+             for l in open(raw, encoding="utf-8").read().splitlines() if not l.startswith("#") and "\t" in l]
+    with open(out, "w", encoding="utf-8", newline="\n") as f:
+        for i, s in enumerate(lines):
+            f.write("%d\t%s\n" % (i, esc(s)))
+    print(len(lines), "English lines in the wiki ->", out, "(キー名と型式名の27行ほどは英語のままでよい)")
 
 
 def todo(src):
@@ -157,3 +213,7 @@ if __name__ == "__main__":
         merge(src)
     elif cmd == "todo":
         todo(src)
+    elif cmd == "extract":
+        extract(src)
+    elif cmd == "wiki":
+        wiki(src)

@@ -1,0 +1,697 @@
+# Wiki(ゲーム内の WIKI)の訳。1行1件「英文<TAB>訳」。\n \t はエスケープ。
+# Wiki の本文はゲーム同梱の中国語訳に入っておらず、source.json に出てこない(2026-12-18 に判明)。
+# Wiki は画面の1行ずつを Label に入れて訳を引くので、キーは画面に出る形(箇条書きの "- " を取った文、見出しは大文字)。
+# 集め方と更新のしかたは README の「Wiki」。キー名の行(ENTER、CTRL+A など)は英語のままにしてここに書かない。
+RANKS AND VETERANS	階級とベテラン
+PRISONERS AND SURRENDER	捕虜と降伏
+THE MEDIC TENT	医療テント
+WOUNDED AND MEDICS	負傷と衛生兵
+GRENADES AND CLOSE QUARTERS	手榴弾と近接戦
+HOW SOLDIERS FIGHT	兵の戦い方
+GETTING IN AND OUT	乗り降り
+FIRE AND STANCE	射撃と姿勢
+GIVING ORDERS	命令の出し方
+AIR STRIKES	航空攻撃
+HELICOPTERS	ヘリコプター
+ARTILLERY AND ROCKETS	砲とロケット
+AIRCRAFT, ARTILLERY AND STRIKES	航空機・砲・攻撃
+TANKS	戦車
+ARMOURED CARRIERS	装甲輸送車
+LIGHT VEHICLES	軽車両
+SUPPLY AND DIGGING	補給と掘削
+ENGINEERS, MORTARS AND MEDICS	工兵・迫撃砲・衛生兵
+RECON AND SNIPERS	偵察と狙撃
+ANTI-TANK AND ANTI-AIR	対戦車と対空
+RIFLES AND MACHINE GUNS	小銃と機関銃
+SOLDIERS	兵士
+POSITIONS	陣地
+WALLS	壁
+OBSTACLES	障害物
+BASES	拠点
+BASE BUILDINGS	拠点の建物
+MEN AND THE ARMY CAP	兵員と軍の上限
+WHEN SUPPLY STOPS	補給が止まった時
+SUPPLY IN SKIRMISH	スカーミッシュの補給
+Takes back the trench marker under the pointer, the last point of a fire plan, your last line with the map pencil. In the sandbox it hands the squads you hold back to their general.	ポインターの下の塹壕の印、射撃計画の最後の点、マップのペンで引いた最後の線を取り消す。サンドボックスでは、持っている分隊をその指揮官に返す。
+The build wheel under the pointer. In the sandbox, the build panel.	ポインターの下の建設ホイール。サンドボックスでは建設パネル。
+Pauses the battle; you can still give orders. Online it pauses for everyone.	戦闘を一時停止する。止まっている間も命令は出せる。オンラインでは全員が止まる。
+OVERVIEW	概要
+PERFORMANCE runs the same battle on every PC to show how yours handles it	「パフォーマンス」は同じ戦闘をどのPCでも流し、あなたのPCでどう動くかを見せる
+SANDBOX lets you choose both armies and place them, then play or watch	「サンドボックス」は両軍を選んで配置し、自分で遊ぶか観戦する
+DEFEND is the defence of your HQ against waves that get larger every time	「防衛」は、毎回大きくなっていくウェーブから司令部を守る
+FRONTLINES is a war over a whole front in real time	「フロントライン」は前線全体をめぐるリアルタイムの戦争
+INFANTRY is a skirmish in one city with no aircraft and no heavy artillery	「歩兵」は1つの都市でのスカーミッシュで、航空機も重砲も無い
+SKIRMISH RTS is the full game with bases, supply and every unit	「スカーミッシュRTS」は拠点・補給・全ユニットがそろった完全なゲーム
+TUTORIAL teaches the controls in one short battle	「チュートリアル」は短い戦闘1つで操作を教える
+every mode has the same soldiers, vehicles, buildings, supply and controls. only the rules change	どのモードも兵・車両・建物・補給・操作は同じ。変わるのはルールだけ
+the modes you can play alone are under SINGLE PLAYER on the main menu. with friends the mode is chosen on the GAME row in the MULTIPLAYER lobby	1人で遊べるモードはメインメニューの「シングルプレイ」にある。友達と遊ぶ時は「マルチプレイ」のロビーの「ゲーム」の行でモードを選ぶ
+AFTER THE TUTORIAL	チュートリアルの後
+CHAPTERS	章
+SKIRMISH RTS is the next step. you start with a FORWARD BASE, and the first building to put down is a BARRACKS from the BASE tab	次は「スカーミッシュRTS」。「前線拠点」1つから始まり、最初に建てるのは「拠点」タブの「兵舎」
+the tutorial has five chapters, YOUR MEN, CONTACT, THE ASSAULT, ARMOUR and YOUR SUPPLY	チュートリアルは「あなたの兵」「接敵」「強襲」「装甲」「あなたの補給」の5章
+the menu shows START HERE on it until you have finished it once	一度終えるまで、メニューのチュートリアルには「ここから始める」と出る
+the TUTORIAL is one short battle that teaches the controls as you play it	「チュートリアル」は、遊びながら操作を覚える短い戦闘1つ
+GENERALS	指揮官
+SETUP	設定
+there are 3 flags in a 1v1 and 5 when a side has two players. a warning shows when your tickets drop under a quarter	旗は1対1で3本、1陣営に2人いる時は5本。チケットが4分の1を切ると警告が出る
+losing a tank or a helicopter takes 4 tickets, an armoured carrier 3, a supply vehicle 1 and any other vehicle 2	戦車かヘリを失うとチケット4、装甲輸送車は3、補給車両は1、その他の車両は2
+every soldier lost costs 1 ticket and a base costs 25	兵を1人失うごとにチケット1、拠点は25
+the side holding fewer flags loses tickets over time	旗を少なく持っている側が、時間とともにチケットを失う
+each side has 150 tickets at the start, or 200, 400, 600 or 800 if you change the row	各陣営は開始時にチケット150。行を変えれば200・400・600・800にもできる
+a side wins by taking or destroying every enemy base	敵の拠点をすべて奪うか破壊した陣営が勝つ
+a general sees only what its own soldiers see, and pays the same prices as you	指揮官は自分の兵が見ているものしか見えず、あなたと同じ値段を払う
+every bot seat has its own general. ECHELON is the first on the row, and it pairs its infantry squads with vehicles	ボットの席にはそれぞれ指揮官が付く。行の最初は「エシュロン」で、歩兵の分隊を車両と組ませる
+every side has at least one player or bot	どの陣営にも少なくとも1人のプレイヤーかボットがいる
+each seat is empty, a player, or a bot with its own general. a bot can also sit on your side	各席は空席、プレイヤー、自分の指揮官を持つボットのどれか。ボットはあなたの陣営に座ることもできる
+the seats can be 1v1, 2v2, 3v3, three sides, three sides of two, or six sides	席の組み方は1対1、2対2、3対3、3陣営、2人ずつの3陣営、6陣営
+ARMY CAP, on the seats page, is the largest army each player can have. it reads like 150 EACH · 300 TOTAL. left alone it splits 300 between the seats, and its last step is UNLIMITED. in a lobby every player has to agree before it goes past 300 in all	「軍の上限」(席のページ)は、各プレイヤーが持てる軍の最大。「150 EACH · 300 TOTAL」のように出る。触らなければ300を席で分け、最後の段階は「無制限」。ロビーでは、合計300を超えるには全員の同意が要る
+WATCH THE AI PLAY gives your side to a general as well, and you watch	「AIのプレイを観戦」は、あなたの陣営も指揮官に任せて観戦する
+FOG OF WAR is OFF, ON or BLACK. under BLACK the ground nobody has seen is black, trees included	「戦場の霧」は「オフ」「オン」「黒」。「黒」では誰も見ていない地面が木も含めて真っ黒になる
+ENEMY is one side, or THE OTHER TWO and THE OTHER FIVE when three or six sides play	「敵」は1陣営か、3陣営・6陣営の時は「他の2陣営」「他の5陣営」
+the next page has YOUR SIDE, ENEMY, MODE, FOG OF WAR, MAP SIZE and the seats	次のページには「あなたの陣営」「敵」「モード」「戦場の霧」「マップの大きさ」と席がある
+the map comes first. the first card is MAP GENERATOR, which makes a new map for the match. the other cards are fixed maps	最初にマップを選ぶ。最初のカードは「マップ生成」で、試合用に新しいマップを作る。他のカードは決まったマップ
+it is played against generals, with friends against generals, or against other players	指揮官(AI)と戦う、友達と組んで指揮官と戦う、他のプレイヤーと戦う、のどれかで遊ぶ
+this is the full game. you build bases, bring up supply and train an army	これが完全なゲーム。拠点を建て、補給を運び、軍を訓練する
+CITY SETTINGS	都市の設定
+NOT IN THIS MODE	このモードに無いもの
+OUTSKIRTS is FEW, SOME or MANY, houses with gardens round the edge of the city	「郊外」は「少ない」「少し」「多数」。都市の縁に庭付きの家が並ぶ
+INDUSTRY is NONE, SOME or MORE, industrial works on the edges of the city	「工業」は「なし」「少し」「多め」。都市の端に工場地帯ができる
+PARKS is FEW, SOME or MANY. the blocks round a park face onto it, so a park always has buildings round it	「公園」は「少ない」「少し」「多数」。公園の周りの区画は公園を向くので、公園の周りには必ず建物がある
+RIVER is NONE, ONE or TWO. a river runs along one side of the city, with a street on each bank and a bridge wherever an avenue crosses it. with sea or cliffs round the city there is no river	「川」は「なし」「1」「2」。川は都市の片側に沿って流れ、両岸に通りがあり、大通りが渡る所には橋が架かる。都市の周りが海か崖なら川は無い
+SIZE is SMALL or MEDIUM. MEDIUM is all city and can run slowly on older computers. the page says so when you pick it	「大きさ」は「小」か「中」。「中」は全部が市街で、古いPCでは重くなることがある。選ぶとページにそう出る
+there is no air defence, the MANPADS team included, as nothing flies	飛ぶものが無いので、防空も無い(MANPADS班も無い)
+you cannot build a helipad, so there are no helicopters, air strikes, jets, napalm or nuke	ヘリパッドを建てられないので、ヘリ・航空攻撃・ジェット機・ナパーム・核は無い
+it is on the GAME row in a MULTIPLAYER lobby	「マルチプレイ」のロビーの「ゲーム」の行で選べる
+tanks, carriers, MRAPs, technicals and jeeps are twice the price	戦車・輸送車・MRAP・テクニカル・ジープは値段が2倍
+it is always CONQUEST, and only soldiers on foot take a flag	必ず「コンクエスト」で、旗を取れるのは徒歩の兵だけ
+INFANTRY is a skirmish in one large city with no aircraft, no heavy artillery and no nuke	「歩兵」は1つの大きな都市でのスカーミッシュで、航空機・重砲・核は無い
+THE INFANTRY MODE	歩兵モード
+YOUR GENERALS	味方の指揮官
+SUPPLY AND REINFORCEMENTS	補給と増援
+ZONES	地域
+players on the same side share nothing. every player has his own SUPPLY and MEN	同じ陣営のプレイヤーは何も共有しない。各プレイヤーが自分の「補給」と「兵」を持つ
+two MAXXPROs with the riflemen in them cost 500 supply	小銃兵を乗せた MAXXPRO 2台で補給500
+nothing flies except the BLACK HAWK of the West, so there is a helipad for it and no air defence	飛ぶのは西側の BLACK HAWK だけなので、そのためのヘリパッドがあり、防空は無い
+there are no heavy guns or rocket launchers. the mortar sections stay	重砲もロケット砲も無い。迫撃砲班は残る
+there are no tanks, no BMP or BRADLEY and no ATGM team. the AT team with its RPGs stays	戦車、BMP・BRADLEY、ATGM班は無い。RPGを持つ対戦車班は残る
+it is played on the city maps, and on MAP GENERATOR at SMALL	都市マップと、「マップ生成」の「小」で遊ぶ
+the war also ends if the enemy general surrenders	敵の指揮官が降伏しても戦争は終わる
+taking the enemy railhead also wins. it takes 3 soldiers on foot within 70 m of it, with none of the enemy there, for 180 seconds. it cannot be done in the first 5 minutes	敵の鉄道終点を奪っても勝つ。その70 m以内に徒歩の兵3人がいて、敵が1人もいない状態を180秒続ける。最初の5分間はできない
+a side loses when THE LINE reaches 0	「戦線」が0になった陣営が負ける
+hold ALT and drag to draw a line for them to hold. hold CTRL and drag to draw an attack	ALTを押したままドラッグで守らせる線を描く。CTRLを押したままドラッグで攻撃を描く
+your own generals each take a stretch of the front on the STAFF tab	味方の指揮官は「幕僚」タブでそれぞれ前線の一区間を受け持つ
+vehicles drive in from the edge of the map	車両はマップの端から走ってくる
+infantry you buy waits at your HQ. right click a spot and a lorry brings 12 soldiers there	買った歩兵は司令部で待つ。場所を右クリックすると、トラックが兵12人をそこへ運ぶ
+supply comes in by lorry, and every base has one	補給はトラックで届き、どの拠点も1台持っている
+nothing drains in the first 15 minutes. after that the side holding fewer zones loses morale	最初の15分間は何も減らない。その後は、持っている地域が少ない側の士気が下がる
+THE LINE is the morale of each side, from 100 down to 0	「戦線」は各陣営の士気で、100から0まで
+ground is held by what is built on it, an HQ, a forward base, an outpost, or a trench or building with soldiers in it. soldiers on their own hold nothing	地面を持っているのは、その上に建てたもの: 司令部、前線拠点、前哨、または兵が入った塹壕や建物。兵だけでは何も持てない
+the front is divided into zones. a zone is held by the forward base standing in it	前線は地域に分かれている。地域を持つのは、そこに立っている前線拠点
+every player starts with two diggers and his supply. the general starts the same way and buys its army as you do	各プレイヤーは掘削機2台と補給で始める。指揮官も同じように始め、あなたと同じように軍を買う
+CARRY ON continues your war from where you left it and shows its day and hour. A NEW WAR starts a fresh one	「続ける」は前回の続きから戦争を再開し、その日と時刻を表示する。「新しい戦争」は最初から始める
+THE MODE is DEFAULT or INFANTRY. DEFAULT is the whole war with armour, artillery, rockets, aircraft and air defence. INFANTRY is lower down this page	「モード」は「標準」か「歩兵」。「標準」は装甲・砲・ロケット・航空機・防空がそろった戦争全体。「歩兵」はこのページの下にある
+pick a map from PRE-MADE MAPS or make one with MAP GENERATOR, then choose YOUR SIDE	「既製マップ」からマップを選ぶか「マップ生成」で作り、「あなたの陣営」を選ぶ
+FRONTLINES is a war over a whole front in real time. every battle on the front plays at full speed, and the war goes on around it	「フロントライン」は前線全体をめぐるリアルタイムの戦争。前線のどの戦闘も等速で進み、その周りで戦争が続く
+MAP SETTINGS	マップの設定
+SIDE SETTINGS	陣営の設定
+TACTICS SETTINGS	戦術の設定
+WAVE SETTINGS	ウェーブの設定
+STARTING POSITION	開始位置
+your HQ falls when their soldiers on foot hold it with none of yours there for 1:00. the war is over	敵の徒歩の兵が司令部を、味方が1人もいない状態で1:00保持すると司令部が落ちる。そこで戦争は終わり
+NEW MAP makes another one, and the picture next to the rows shows it	「新しいマップ」で別のマップを作り、行の隣の図にそれが出る
+the map has the rows of the map generator, BIOME, SIZE, CITIES, TOWNS, RIVERS, HILLS, WOODS and STARTS	マップにはマップ生成の行「バイオーム」「大きさ」「都市」「町」「川」「丘」「森」「開始」がある
+WAVE PAY is the supply you get for every wave you beat, OFF, LOW, NORMAL or HIGH	「ウェーブの報酬」は、ウェーブを1つ退けるたびにもらう補給。「オフ」「低」「普通」「高」
+YOUR SIDE is the West or the East, and the waves are the other side	「あなたの陣営」は西か東で、ウェーブはもう一方の陣営
+WARNING is what you see of their plan before they arrive. it can be WHERE THEY COME ON, THE WHOLE PLAN with the route of each group and what it is going for, or THEIR EDGE ONLY with just the clock and the edge of their ground	「警告」は、敵が来る前に見える敵の計画。「出現場所」、各集団の進路と狙いまで分かる「計画全体」、時計と敵の地面の端だけの「敵の端のみ」がある
+MIXES lists every mix of units they can bring, turned on and off the same way	「混成」は、敵が連れてこられるユニットの組み合わせの一覧。同じようにオン・オフする
+TACTICS lists every plan they can use. turn off the ones you do not want. the last one always stays on	「戦術」は、敵が使える計画の一覧。要らないものはオフにする。最後の1つは必ずオンのまま
+ON THE MAP AT ONCE is the most soldiers of a wave that can be on the map, 60, 90 or 120. it starts at 90	「同時にマップ上」は、1ウェーブのうちマップ上にいられる兵の最大数で、60・90・120。最初は90
+GROWTH is how much larger every wave is than the last, from +30% to +100%. it starts at +70%	「成長」は、各ウェーブが前のウェーブよりどれだけ大きくなるかで、+30%から+100%。最初は+70%
+FIRST WAVE is 1 to 4 IFVs full of soldiers. it starts at 2	「ウェーブ1」は兵を満載したIFV 1〜4台。最初は2
+THE CALL is how long the warning stands before they arrive, from none up to 2:00. it starts at 0:30	「呼びかけ」は、敵が来るまで警告が出ている時間で、なしから2:00まで。最初は0:30
+they use smoke and bring their vehicles up in front of their infantry as cover	敵は煙を使い、車両を歩兵の前に出して盾にする
+the first four can come from wave one. the larger plans wait until the waves are large enough for them	最初の4つはウェーブ1から来うる。大きな計画は、ウェーブが十分大きくなるまで待つ
+every wave picks one plan and one mix of units	各ウェーブは計画1つとユニットの組み合わせ1つを選ぶ
+while a wave is on, the bar shows its number, its strength compared with the first wave, how much of it is destroyed and the point at which the next one is called	ウェーブの最中、バーにはその番号、最初のウェーブと比べた強さ、破壊した割合、次が呼ばれる時点が出る
+when a wave is too large for the map, the rest of it waits off the map and comes on as the first groups fall. beyond that, the extra strength goes into its soldiers, who attack harder and hold out longer before they break	ウェーブがマップに対して大きすぎる時は、残りがマップの外で待ち、先の集団が倒れるにつれて入ってくる。それを超えた分の強さは兵に回り、攻撃が激しくなり、崩れるまで長く持ちこたえる
+a wave the timer moved on from keeps fighting. what is left of a beaten wave joins the next one, or pulls back off the map when the next one needs the room	タイマーで次へ進んだウェーブも戦い続ける。退けたウェーブの残りは次のウェーブに加わるか、次のウェーブに場所が要る時はマップの外へ退く
+the next wave comes when 70% of the last one is out of the fight or when the wave timer runs out, whichever is first. the timer is 2:00 for the first wave and 20 seconds longer for every wave after it	次のウェーブは、前のウェーブの70%が戦闘不能になった時か、ウェーブのタイマーが切れた時の早い方で来る。タイマーは最初のウェーブが2:00で、以後1ウェーブごとに20秒ずつ長くなる
+tanks and mortars come from wave 3, the TOS from wave 5 and helicopters from wave 7	戦車と迫撃砲はウェーブ3から、TOSはウェーブ5から、ヘリはウェーブ7から来る
+wave one is 2 IFVs full of soldiers. every wave after it is 70% larger	ウェーブ1は兵を満載したIFV 2台。以後のウェーブは毎回70%大きくなる
+red arrows on the map show where each group of the wave is coming from	マップ上の赤い矢印が、ウェーブの各集団がどこから来るかを示す
+before every wave a warning goes up with WAVE and its number, 30 seconds before they arrive unless you change it	各ウェーブの前に、「ウェーブ」と番号の警告が出る。変えなければ敵が来る30秒前
+START NOW on that bar ends the wait, and the first wave comes 10 seconds later	そのバーの「今すぐ開始」で待ちを終えると、10秒後に最初のウェーブが来る
+before the first wave you have time to dig in, 5:00 unless you change it	最初のウェーブの前に陣地を掘る時間がある。変えなければ5:00
+their ground runs along their edge of the map. your units cannot go there or build there	敵の地面はマップの敵側の端に沿っている。味方のユニットはそこへ行けず、建設もできない
+each player starts with a FOB out towards the enemy, with a digger and some infantry behind it	各プレイヤーは敵の方へ出たFOB(前線拠点)1つと、その後ろの掘削機と少しの歩兵で始める
+your HQ is at your end of the map, and what you buy arrives there, as in FRONTLINES	司令部はマップの自分側の端にあり、買ったものはフロントラインと同じくそこに届く
+the war ends only when your HQ falls	戦争が終わるのは司令部が落ちた時だけ
+it is a FRONTLINES war on a new map every time, with the same supply, units, bases and reserve. the enemy side is the waves	毎回新しいマップでのフロントラインの戦争で、補給・ユニット・拠点・予備は同じ。敵側はウェーブ
+you defend your HQ against waves that do not stop. every wave is larger than the last and uses a different plan	止まないウェーブから司令部を守る。ウェーブは毎回前より大きく、違う計画を使う
+SANDBOX is also in the MULTIPLAYER lobby	「サンドボックス」は「マルチプレイ」のロビーにもある
+THE AI PANEL opens with its settings. its key is on the OTHER MODES page of CONTROLS	「AIパネル」はその設定とともに開く。キーは「操作」の「その他のモード」のページにある
+MAP GENERATOR sets up the ground for the battle. USE MAP takes you back to your armies	「マップ生成」で戦闘の地形を作る。「マップを使う」で軍の画面に戻る
+PLAY puts you in command. SPECTATE lets both sides fight without you	「プレイ」で指揮を執る。「観戦」は両陣営をあなた抜きで戦わせる
+everything is placed by hand before the battle starts	戦闘が始まる前に、すべてを手で配置する
+every card shows a photograph of its unit, and there is no limit on how many you take	どのカードにもユニットの写真があり、取る数に制限は無い
+you choose both armies card by card, place them where you want and then play or watch	両軍をカードで1枚ずつ選び、好きな場所に置いてから、遊ぶか観戦する
+CHECK MY PC runs every graphics preset, three zooms and every switch on your PC in two to four minutes, then gives your own settings back. the result goes into your match report	「PCをチェック」は、すべての画質プリセット・3段階のズーム・すべてのスイッチを2〜4分であなたのPCで試し、終わると元の設定に戻す。結果は試合レポートに入る
+MEN STANDING and MEN FIGHTING add more soldiers to the battle	「健在な兵」「戦闘中の兵」で戦闘に兵を増やす
+when a switch is off, the top left of the screen says so next to the FPS. ALL BACK ON turns everything back on	スイッチがオフの時は、画面左上のFPSの横にそう出る。「ALL BACK ON」で全部オンに戻る
+the sliders lower one part of the game at a time. 100% is the game as it is and 0 turns that part off. closing PERFORMANCE puts every slider back	スライダーはゲームの一部分ずつを軽くする。100%はそのまま、0はその部分を切る。「パフォーマンス」を閉じるとスライダーは全部戻る
+pick a battle, LIGHT, STANDARD or HEAVY	戦闘を「軽」「標準」「重」から選ぶ
+it is single player only, as it is about your own PC	あなたのPCについてのものなので、シングルプレイだけ
+the same battle on every PC, to show how yours runs it and which settings to lower	どのPCでも同じ戦闘を流し、あなたのPCでどう動くか、どの設定を下げればよいかを見せる
+DROPS	投下
+WHAT A LOAD IS WORTH	積荷の価値
+a supply drop that nobody takes is gone after seven minutes	誰も取らない補給投下は7分で消える
+now and then a supply drop lands on the map. hold it for 30 to 60 seconds with soldiers or a vehicle within 20 m and no enemy there, and it pays 350 to 700 supply	時々、マップに補給投下が落ちてくる。兵か車両で20 m以内を30〜60秒、敵がいない状態で押さえると、補給350〜700が入る
+a crate of 60 to 120 supply comes down by parachute at your main base about every two minutes. it needs no road	約2分ごとに、補給60〜120の箱が本拠地にパラシュートで降りてくる。道は要らない
+soldiers take a town by standing on its square for 60 seconds with no enemy there. it stays yours when they leave	兵は町の広場に60秒立ち、敵がいなければ町を取る。兵が離れても自分のもののまま
+every town you hold adds to every load. the first adds 30%, the second 20% and every one after that 10%	持っている町はどれも、すべての積荷を増やす。1つ目は30%、2つ目は20%、それ以降は1つごとに10%
+a long road brings bigger loads, but fewer of them. a base close to your edge of the map brings in the most supply a minute	道が長いと積荷は大きいが回数が減る。マップの自分側の端に近い拠点が、1分あたりの補給を一番多く運ぶ
+a base in a town gets bigger loads. on the town square a load is about two and a half times the load of a base 60 m or more from any town	町の中の拠点は積荷が大きい。町の広場なら、どの町からも60 m以上離れた拠点の約2.5倍
+nobody drives a lorry by hand	トラックを手で運転する人はいない
+a new base sends for its first load as soon as it is finished	新しい拠点は完成するとすぐに最初の積荷を呼ぶ
+each base has one lorry of its own. you can buy two more on the base panel for 135 supply each	各拠点は自分のトラックを1台持つ。拠点のパネルで、1台135の補給であと2台買える
+it leaves on its next run 18 seconds after it unloads, so a base at the end of a long road gets fewer loads	荷を下ろして18秒後に次の便に出るので、長い道の先の拠点は積荷の回数が減る
+supply comes by lorry. a lorry drives in from your edge of the map along the road to its base, unloads and drives back	補給はトラックで届く。トラックはマップの自分側の端から道を通って拠点まで走り、荷を下ろして戻る
+click SUPPLY on the top bar to open HOW SUPPLY WORKS. its key is on the INTERFACE page of CONTROLS	上のバーの「補給」をクリックすると「補給の仕組み」が開く。キーは「操作」の「インターフェース」のページにある
+the top bar shows your supply, what your bases bring in a minute and what your towns add to every load	上のバーには、補給、拠点が1分に運ぶ量、町がすべての積荷に足す分が出る
+every side starts with 840 supply	どの陣営も補給840で始まる
+supply is what you pay with for bases, buildings, soldiers and vehicles. there is no limit to how much you can hold	補給は拠点・建物・兵・車両に払うもの。持てる量に上限は無い
+YOUR HQ	あなたの司令部
+A LOST LORRY	失ったトラック
+you can hold 4, 5 or 6 bases by the size of the map	持てる拠点はマップの大きさで4・5・6
+the HQ is counted as a base. the first base you build costs 210 supply, and each one after that is 35 more	司令部も拠点に数える。最初に建てる拠点は補給210、以後1つごとに35ずつ高くなる
+if the HQ is lost, the next base you set up becomes your HQ	司令部を失うと、次に建てた拠点が司令部になる
+your first base is your HQ. in a skirmish it is there from the start, with a digger and three soldiers who guard it. the three do not count on your army	最初の拠点が司令部。スカーミッシュでは最初からあり、掘削機1台と警備の兵3人がいる。この3人は軍に数えない
+a bought lorry is gone from its base for good. a base that loses its own lorry has none until you buy one for it	買ったトラックは失えばそれきり。自分のトラックを失った拠点は、買い足すまでトラックが無い
+a lorry destroyed on the road loses its load, and half its price comes back to you	道で破壊されたトラックは積荷を失い、値段の半分が戻る
+the word SUPPLY on the top bar changes to NO BASE, BASE GOING UP or 1 BASE CUT OFF while something is wrong. the base panel shows ROAD CUT or NO ROAD	何か問題がある間、上のバーの「補給」の文字が「拠点なし」「拠点建設中」「拠点1つ孤立」に変わる。拠点のパネルには「道路切断」か「道路なし」と出る
+the buildings of a cut base stop working until it is joined up again	孤立した拠点の建物は、つながり直すまで働かない
+a base that is lost, destroyed or not yet finished cuts every base beyond it. a cut base sends out no lorry, and a lorry already on its way turns back with its load	失った・破壊された・まだ完成していない拠点があると、その先の拠点がすべて孤立する。孤立した拠点はトラックを出さず、向かっている途中のトラックは積荷ごと引き返す
+a base is supplied only while its road runs back to your edge of the map through bases that are yours, standing and finished. a lost river crossing cuts it too	拠点に補給が届くのは、その道が自分の・立っている・完成した拠点を通ってマップの自分側の端までつながっている間だけ。川の渡河点を失っても切れる
+RUNNING OUT	弾切れ
+IN THE FIELD	野外では
+AT A BASE	拠点では
+a soldier out of ammunition, with no way to get more and an enemy within 45 m for a minute, surrenders	弾が切れ、補給する手も無く、45 m以内に敵が1分間いた兵は降伏する
+soldiers fire shorter bursts as their ammunition runs low. near the end they fire only at what they can see	弾が少なくなると兵は短い連射にする。終わり近くでは見える相手にしか撃たない
+PRESERVE AMMO has soldiers fire one or two rounds at a time so their ammunition lasts	「弾薬を節約」では、兵が1〜2発ずつ撃って弾を持たせる
+with AUTO RE-ARM on, a soldier goes for ammunition when he is down to under a third of it. with it off he goes only when he is out	「自動再補給」がオンなら、兵は弾が3分の1を切ると補給に行く。オフなら切れた時だけ行く
+AUTO RE-ARM and PRESERVE AMMO are on the card of a selected squad	「自動再補給」と「弾薬を節約」は、選択した分隊のカードにある
+the ammo truck is on the SUPPLY AND DIGGING page of VEHICLES	弾薬トラックは「車両」の「補給と掘削」のページにある
+farther out, one soldier from each squad goes back up to 250 m for a box and brings it to his squad	それより遠くでは、各分隊から1人が250 mまで戻って弾薬箱を取り、分隊に持ってくる
+soldiers within 45 m of a base with crates are handed ammunition where they stand. so are soldiers within 35 m of an ammo truck that has stopped, a carrier with crates or an ammunition dump	箱のある拠点から45 m以内の兵は、その場で弾薬を渡される。止まっている弾薬トラック、箱を積んだ輸送車、弾薬集積所から35 m以内の兵も同じ
+a base that is cut off runs out of crates within three minutes	孤立した拠点は3分以内に箱が尽きる
+a base holds up to 12 crates of ammunition and starts with none. each lorry run brings about one crate	拠点は弾薬箱を12個まで持て、最初は0。トラック1便で約1箱届く
+apart from that a general plays by the same supply rules as you	それ以外は、指揮官もあなたと同じ補給のルールで戦う
+AI SUPPLY gives the generals 50% to 200% of each load their lorries bring. at 100% they get the same as you	「AIの補給」は、指揮官のトラックが運ぶ各積荷を50%〜200%にする。100%ならあなたと同じ
+with the army full a card says ARMY FULL	軍が上限に達すると、カードに「軍が上限」と出る
+the wounded, the dead, prisoners and the three guards of your HQ do not count, and neither do the lorry, the ammo truck or the digger	負傷者・戦死者・捕虜・司令部の警備3人は数えない。トラック・弾薬トラック・掘削機も数えない
+ARMY CAP on the seats page sets the cap. left alone it gives the whole map 300, so each player has 150 in a 1v1	上限は席のページの「軍の上限」で決める。触らなければマップ全体で300、1対1なら1人150
+ARMY on the top bar counts your army against its cap. each soldier counts 1 and each vehicle 2	上のバーの「軍」は、軍の上限に対する今の軍の大きさ。兵は1人1、車両は1台2と数える
+with too few MEN a card says NO MEN and how long until you have enough	「兵員」が足りないと、カードに「兵なし」と、足りるまでの時間が出る
+a crew that gets out of a wreck alive goes back into MEN	残骸から生きて降りた乗員は「兵員」に戻る
+with two players on a side, each side can hold up to 100, shared between its players	1陣営に2人いる時は、各陣営が最大100まで持て、それを2人で分ける
+it refills only up to 16 for the West, 20 for the East and 26 for the REBELS in a 1v1. you start above that, so it refills only once you have spent below it	1対1では、西は16、東は20、反乱軍は26までしか回復しない。始めはそれより多いので、それを下回るまで使ってから回復が始まる
+MEN refills by itself, about 3 a minute in the first minutes and slower after ten minutes. every flag you hold adds 3 a minute	「兵員」はひとりでに回復する。最初の数分は1分に約3、10分を過ぎると遅くなる。持っている旗1本ごとに1分あたり3増える
+in a skirmish the West starts with 30, the East with 36 and the REBELS with 45	スカーミッシュでは、西は30、東は36、反乱軍は45で始まる
+the lorry, the ammo truck and air strikes take none	トラック・弾薬トラック・航空攻撃は兵員を使わない
+MEN on the top bar is how many more soldiers you can put on the map. a squad takes one for each soldier in it, and a vehicle one for each of its crew	上のバーの「兵員」は、あと何人マップに出せるか。分隊は兵1人につき1、車両は乗員1人につき1を使う
+IN THE OTHER MODES	他のモードでは
+WHICH SIDE BUILDS WHAT	どの陣営が何を建てるか
+the INFANTRY mode has no HELIPAD	「歩兵」モードには「ヘリパッド」が無い
+DEFEND sells the defences and the MEDIC TENT	「防衛」では防御施設と「医療テント」を売っている
+in FRONTLINES you can build the FORWARD BASE, the OUTPOST, the MEDIC TENT, the HELIPAD and the defences. there is no BARRACKS, FACTORY or RESEARCH there	「フロントライン」で建てられるのは「前線拠点」「前哨」「医療テント」「ヘリパッド」と防御施設。「兵舎」「工場」「研究」は無い
+only the West and the East build the RESEARCH building and the HELIPAD	「研究」の建物と「ヘリパッド」を建てられるのは西と東だけ
+every side can build the FORWARD BASE, the OUTPOST, the BARRACKS, the FACTORY and the MEDIC TENT	どの陣営も「前線拠点」「前哨」「兵舎」「工場」「医療テント」を建てられる
+you can never take back the work of another player on your side, or your last finished base	同じ陣営の他のプレイヤーの建設や、自分の最後の完成した拠点は取り消せない
+right drag over your own work to take it back. you get the full price back while it is only staked out, and up to half once it stands	自分の建設の上を右ドラッグすると取り消せる。杭を打っただけの間は全額、建った後は最大半額が戻る
+in a skirmish everything goes up 20% faster than in the other modes	スカーミッシュでは、他のモードより何でも20%速く建つ
+only the soldiers you send build your buildings. more soldiers build faster, but each extra soldier on a building adds less than the one before	建物を建てるのは、あなたが送った兵だけ。兵が多いほど速いが、1人増えるごとに増える分は前の1人より少ない
+select soldiers, click a card on the BASE tab, then click the ground. the soldiers you selected build it, and right click cancels	兵を選び、「拠点」タブのカードをクリックしてから地面をクリックする。選んだ兵が建て、右クリックで取り消す
+it is never captured and does not count as a base. when it is destroyed its store blows up, and its trench and guns stay	占領されることは無く、拠点にも数えない。破壊されると備蓄が爆発し、塹壕と銃は残る
+it must stand on high ground, and not within 80 m of an enemy base or outpost	高い所に建てる必要があり、敵の拠点か前哨から80 m以内には建てられない
+it starts with 2 crates and holds 10	最初は弾薬箱2つで、10まで持てる
+a forward base can feed two outposts. click a base to choose which one feeds it	前線拠点1つで前哨2つに補給できる。拠点をクリックすると、どの拠点から補給するかを選べる
+its trench to a forward base, 40 to 120 m long, is laid out with it and costs nothing. runners keep it stocked	前線拠点への塹壕(長さ40〜120 m)は前哨と一緒に引かれ、費用はかからない。運搬兵が備蓄を補充する
+an OUTPOST stands in front of a forward base. it has two machine guns, sandbags, wire and an ammunition store where soldiers draw ammunition	「前哨」は前線拠点の前に置く。機関銃2挺、土嚢、鉄条網と、兵が弾薬を受け取る弾薬庫がある
+an enemy takes a base by standing in it for 60 seconds, or 30 if nobody of its own is there. any of its own soldiers within 46 m hold it	敵は拠点の中に60秒立つと拠点を奪う。味方が誰もいなければ30秒。46 m以内に味方の兵が1人でもいれば守れる
+you can hold 4, 5 or 6 bases by the size of the map. in a skirmish your own bases must be 184 m apart	持てる拠点はマップの大きさで4・5・6。スカーミッシュでは自分の拠点どうしを184 m離す必要がある
+the first costs 175 supply, and each base you hold adds 35 supply to the price of the next. a base set up in a house costs by the size of its floors	最初の1つは補給175で、持っている拠点1つごとに次の値段が35上がる。家の中に置いた拠点は、床の広さで値段が決まる
+it gives nothing until it is finished. eight soldiers build it in about 22 seconds, and sixteen is the most that can work on it. work stops while an enemy is within 30 m	完成するまで何も生まない。兵8人で約22秒で建ち、一度に作業できるのは16人まで。30 m以内に敵がいる間は作業が止まる
+a FORWARD BASE has its own lorry, road and ammunition, and your other buildings go up round it	「前線拠点」は専用のトラック・道・弾薬を持ち、他の建物はその周りに建つ
+it must stand within 46 m of one of your bases, except in DEFEND	自分の拠点のどれかから46 m以内に建てる必要がある(「防衛」を除く)
+a hurt soldier who stands within 12 m of the tent, out of fire, is treated there in 6 seconds	撃たれていない状態でテントから12 m以内に立った負傷兵は、そこで6秒で手当てされる
+a wounded soldier is treated inside for 30 seconds. he walks out whole and goes back to his squad	負傷兵は中で30秒手当てを受け、元気になって出てきて分隊に戻る
+the MEDIC TENT trains stretcher bearers, three to a tent. they bring in the wounded and the dead from up to 170 m away	「医療テント」は担架兵を訓練する(1つのテントに3人)。担架兵は170 mまでの負傷者と戦死者を運んでくる
+the INFANTRY mode has none. in FRONTLINES it needs no research	「歩兵」モードには無い。「フロントライン」では研究が要らない
+it can be built only while you have a RESEARCH building standing, and it cannot stand on a hill	「研究」の建物が立っている間だけ建てられ、丘の上には建てられない
+the HELIPAD sells the helicopters and the air strikes. each holds one aircraft at a time	「ヘリパッド」ではヘリと航空攻撃を売っている。それぞれ一度に1機を置ける
+the West and the East build it. the REBELS have none, and all of it is open to them from the start. FRONTLINES needs no research	西と東が建てる。反乱軍には無く、そのぶん最初から全部が開いている。「フロントライン」では研究が要らない
+nothing is researched over time. what it opens stays open while it and its base stand	時間で研究が進むものは無い。開いたものは、この建物とその拠点が立っている間ずっと開いたまま
+while you have RESEARCH you can build tanks, the howitzer, the TOS-1A, the bridge tank and the HELIPAD, and train the sniper pair	「研究」がある間は、戦車・榴弾砲・TOS-1A・架橋戦車・「ヘリパッド」を建て、狙撃ペアを訓練できる
+the lane in front of its door, 8 by 15.5 m, must stay clear. nothing can be built there	扉の前の通り道(8×15.5 m)は空けておく必要があり、何も建てられない
+the FACTORY builds vehicles. in a skirmish a vehicle takes twice as long to build as in the other modes	「工場」は車両を造る。スカーミッシュでは、車両は他のモードの2倍の時間がかかる
+the barracks of the REBELS is dug in, and recruits walk up out of it	反乱軍の兵舎は地面に掘ってあり、新兵はそこから歩いて上がってくる
+it stops while its base is gone, and joins a new base in reach	拠点が無くなると止まり、届く範囲の新しい拠点につながる
+each extra barracks trains 25% faster, up to twice as fast. each barracks or factory takes 2% off what you train, up to 20%	兵舎を1つ増やすごとに訓練が25%速くなり、最大2倍まで。兵舎か工場1つごとに訓練の値段が2%下がり、最大20%
+it must stand within 46 m of one of your bases, and its door may not face into the base	自分の拠点のどれかから46 m以内に建てる必要があり、扉を拠点の内側に向けてはいけない
+the BARRACKS trains soldiers. in a skirmish it trains squads	「兵舎」は兵を訓練する。スカーミッシュでは分隊単位で訓練する
+PLACING THEM	置き方
+DEFEND and FRONTLINES sell the defences too, at the same prices	「防衛」と「フロントライン」でも防御施設を同じ値段で売っている
+right drag over your own work to take it back	自分の建設の上を右ドラッグすると取り消せる
+defences are on the DEFENCES tab. every soldier you send adds his full share of the work	防御施設は「防御施設」タブにある。送った兵は1人ずつ全員が作業の分をこなす
+select soldiers, click a card, then click or drag on the ground. the soldiers you selected build it	兵を選び、カードをクリックしてから、地面をクリックかドラッグする。選んだ兵が建てる
+it can go only on ground that is dug. a blast near it tears it, and netting again puts it back	掘った地面の上にしか置けない。近くの爆発で破れ、もう一度網を張ると元に戻る
+a net over a dug bay stops one drone strike on it, and is used up. rifle fire, grenades and shells go through it	掘った掩体にかけた網は、そこへのドローン攻撃を1回止めて使い切られる。小銃弾・手榴弾・砲弾は通り抜ける
+it cannot go on a road, on a trench or too near another tank trench	道路の上、塹壕の上、他の戦車壕の近くには置けない
+eight soldiers dig it in about 45 seconds, and the digger in about 20	兵8人で約45秒、掘削機なら約20秒で掘る
+tanks, carriers, rocket launchers, the howitzer, armoured cars, the ammo truck and the Gepard can fit in it. lorries, technicals, the digger and the Kub do not fit	戦車、輸送車、ロケット砲、榴弾砲、装甲車、弾薬トラック、ゲパルトが入る。トラック、テクニカル、掘削機、Kubは入らない
+drag to face it. it turns in quarter turns	ドラッグで向きを決める。90度ずつ回る
+a tank trench is a dug hole for one vehicle to fight from. its earth takes 30% off hits on the front and the sides, and nothing at the ramp or from above	戦車壕は、車両1両がそこから戦うための穴。土で正面と側面への被弾が30%減り、斜路と真上からは減らない
+there are five kinds, FIRE TRENCH, COMMUNICATION, SAP, PIT and DUGOUT, and several patterns. the keys that change them while you draw are on the BUILDING AND TRENCHES page of CONTROLS	種類は「射撃塹壕」「通信」「対壕」「壕」「退避壕」の5つで、形もいくつかある。描いている間に切り替えるキーは「操作」の「建物と塹壕」のページにある
+a trench is cover to fight from and to move along. a digger digs faster than soldiers	塹壕は、そこから戦い、そこを通って動ける遮蔽。掘削機は兵より速く掘る
+a trench costs nothing to dig. your nearest soldiers dig it, in crews of three called from within 26 m	塹壕は掘るのに費用がかからない。一番近い兵が、26 m以内から呼ばれた3人組で掘る
+one soldier plants it. if nobody does, a free soldier within 60 m is sent after 6 seconds	兵1人が仕掛ける。誰も仕掛けなければ、6秒後に60 m以内の手の空いた兵が送られる
+an enemy within 6 m who can see it may find it, though less often than a mine	6 m以内でそれが見える敵は見つけることがある。ただし地雷より見つかりにくい
+its own side crosses it safely, and only its own side sees its mark. its blast is half the blast of a land drone	味方は安全に越えられ、印が見えるのも味方だけ。爆発の威力は陸上ドローンの半分
+an enemy on the wire or the bomb sets it off. so does a round through it, a blast close by or DETONATE on its card	線か爆弾に敵が触れると爆発する。弾が当たった時、近くで爆発があった時、カードの「起爆」でも爆発する
+the REBELS have the IED, a bomb disguised as rubbish. drag out its trip wire as you place it, 1 to 9 m long. a plain click lays 4 m	反乱軍は、ゴミに偽装した爆弾IEDを持つ。置く時に仕掛け線を1〜9 m引き出す。ただのクリックなら4 m
+lay one row or two. the keys are on the BUILDING AND TRENCHES page of CONTROLS	1列か2列で敷く。キーは「操作」の「建物と塹壕」のページにある
+they are low and stop no bullets	低いので弾は止めない
+vehicles cannot cross tank traps or push them aside. soldiers walk through the gaps and fire over them	車両は戦車止めを越えられず、押しのけることもできない。兵は隙間を歩いて通り、その上から撃てる
+a vehicle that hits one always loses its tracks or wheels. your own vehicles and aircraft never set them off	触れた車両は必ず履帯か車輪をやられる。味方の車両と航空機では作動しない
+a mine goes off when someone comes within about a metre. it kills within 3.6 m, and its blast reaches 8 m	地雷は誰かが約1 m以内に来ると爆発する。3.6 m以内は即死で、爆風は8 mまで届く
+a mine is hidden until someone finds it. an enemy soldier within 15 m can find one	地雷は誰かが見つけるまで隠れている。15 m以内の敵兵が見つけることがある
+a trench dug through it cuts it	その上に塹壕を掘ると切れる
+wire slows anyone crossing it, and the enemy goes round once they see it	鉄条網は越える者を遅くし、敵は気付くと回り込む
+soldiers or the digger build it	兵か掘削機が作る
+one tank shell bursts a block, a rocket needs two hits and a grenade four. vehicles cannot ram it	戦車砲弾1発でブロック1つが崩れる。ロケットなら2発、手榴弾なら4発。車両で体当たりしても壊せない
+a blast wall is made of blocks of earth in wire, 1.5 m square. soldiers fire over one layer. draw over your wall again for a second layer that nobody fires over	防爆壁は、金網に詰めた1.5 m四方の土のブロックでできている。1段なら兵はその上から撃てる。もう一度上に描くと2段になり、誰も上から撃てなくなる
+a fallen stretch is left as rubble	崩れた区間はがれきとして残る
+three hits bring down a stretch of it. a rocket or a tank shell is a hit, a big blast counts as two, and grenades do nothing	1区間は3発で崩れる。ロケットか戦車砲弾は1発、大きな爆発は2発分で、手榴弾は効かない
+it is one continuous wall 4.2 m high, and it has wire along the top. it stops small arms	高さ4.2 mの切れ目の無い1枚の壁で、上に鉄条網がある。小火器は通さない
+a shell can knock it out	砲弾で壊されることがある
+an empty gun calls the nearest free soldier every few seconds. click it for MAN IT or LEAVE IT	空いた機関銃は数秒ごとに一番近い手の空いた兵を呼ぶ。クリックで「配置につく」か「そのまま」
+it has three belts, and its gunner fetches more when they run dry	弾帯を3本持ち、尽きると射手が取りに行く
+drag to face it. it covers 58 degrees to each side	ドラッグで向きを決める。左右それぞれ58度を受け持つ
+it is a heavy machine gun on a tripod behind sandbags, and it needs a soldier on it	土嚢の後ろの三脚に載せた重機関銃で、兵1人が就く必要がある
+right click it with soldiers held to man its slits	兵を持った状態で右クリックすると銃眼に就かせる
+a working party digs it, as they build a base. it is as strong as a base, falls in slabs and leaves its trench	拠点を建てる時と同じく、作業班が掘る。拠点と同じだけ頑丈で、板ごとに崩れ、塹壕は残る
+a concrete bunker is a 16 m square of trench under a concrete roof, with sixteen firing slits and four trenches out. it gives no supply and is never captured	コンクリート掩蔽壕は、コンクリートの屋根の下にある16 m四方の塹壕で、銃眼16と外へ出る塹壕4本を持つ。補給はせず、占領もされない
+drag to face it. the trench under it has to be dug and straight, and it cannot go on a bend, a junction or the end of a trench	ドラッグで向きを決める。下の塹壕は掘ってあり、まっすぐである必要があり、曲がり角・分岐・塹壕の端には置けない
+it falls after about 5 tank shells or 7 rockets, and crushes those under it. small blasts do nothing to it	戦車砲弾約5発かロケット7発で崩れ、下にいる者を押しつぶす。小さな爆発は効かない
+a bunker is a roof over a dug trench, two or three sections long. mortars, drones and shells on the roof spare the soldiers under it	掩蔽壕は、掘った塹壕にかけた屋根で、2〜3区間の長さ。屋根に当たった迫撃砲・ドローン・砲弾から下の兵を守る
+UNDER THE GROUND	地下
+the bearers bring the wounded in the tunnels to the stretchers, and the doctor treats them there. the dead are brought back too	担架兵がトンネル内の負傷者を担架まで運び、医師がそこで手当てする。戦死者も運び戻す
+the aid post has three stretchers in a tunnel. once it is built, a doctor and two stretcher bearers come from the nearest base and go down to it	救護所はトンネル内に担架3台を持つ。建つと、一番近い拠点から医師1人と担架兵2人が来て降りていく
+a blast nearby never sets it off, and the stretch can be dug again	近くの爆発では決して作動せず、その区間はもう一度掘れる
+it fills its own stretch and one more each way, kills within 4.2 m and leaves a trough on the ground above	自分の区間と前後1区間ずつを埋め、4.2 m以内を殺し、上の地面にくぼみを残す
+one soldier arms it in the tunnel. blow it from the BLOW tab of the tunnel view	兵1人がトンネル内で起爆の準備をする。トンネル画面の「爆破」タブから爆破する
+a C4 charge or a roof brought down closes a stretch	C4爆薬か、天井を崩すと区間がふさがる
+the four nearest soldiers dig the face, about as fast as they walk	一番近い兵4人が掘り進める。速さは歩くのとほぼ同じ
+tunnels are dug from inside in straight lines, and are unseen from above	トンネルは内側からまっすぐ掘り、上からは見えない
+a hatch is a shaft and a ladder down to the tunnels. placed over your own tunnel, it is a way out dug from below	ハッチは、トンネルへ降りる縦穴とはしご。自分のトンネルの上に置けば、下から掘った出口になる
+DOWN INTO THE TUNNELS takes the view down and back up. its key is on the BUILDING AND TRENCHES page of CONTROLS	「トンネルへ降りる」で視点を地下へ降ろし、また上げる。キーは「操作」の「建物と塹壕」のページにある
+nobody captures ground from below	下から地面を占領することはできない
+the floor of a tunnel is 3.6 m down, and nothing above can see in	トンネルの床は地下3.6 mで、上からは何も見えない
+only the REBELS dig tunnels. their cards are on the DEFENCES tab	トンネルを掘るのは反乱軍だけ。カードは「防御施設」タブにある
+the INFANTRY mode has no MANPADS team	「歩兵」モードには MANPADS班が無い
+DEFEND sells every squad but the special forces, at the full price. they arrive at your end of the map	「防衛」では特殊部隊以外の全分隊を定価で売っている。マップの自分側の端に届く
+in FRONTLINES soldiers are trained at a main base, under TRAIN, and cost supply and MEN. the prices are on each page here	「フロントライン」では、兵は本拠地の「訓練」で訓練し、補給と「兵員」がかかる。値段はここの各ページにある
+an ammunition crate refills rockets and missiles, and the drones of an operator	弾薬箱でロケットとミサイル、ドローン操縦士のドローンも補充される
+every soldier carries 8 spare magazines, and a machine gunner 12 belts	兵は1人あたり予備弾倉8本、機関銃手は弾帯12本を持つ
+the REBELS have no RESEARCH building, so the cards that need one are open to them from the start	反乱軍には「研究」の建物が無いので、それが必要なカードは最初から開いている
+the REBELS pay half for everything the barracks trains, except the ATGM team	反乱軍は、兵舎で訓練するものすべてが半額(ATGM班を除く)
+every barracks or factory you have standing takes 2% off the price, up to 20%	立っている兵舎か工場1つごとに値段が2%下がり、最大20%
+right click a card to take the newest order off its queue. its supply and men are given back	カードを右クリックすると、そのキューの一番新しい注文を取り消す。補給と兵員は戻る
+every extra barracks trains 25% faster, up to twice as fast	兵舎を1つ増やすごとに訓練が25%速くなり、最大2倍まで
+a squad takes 6.4 seconds a soldier to train, and never more than 60 seconds	分隊の訓練は兵1人につき6.4秒で、60秒を超えることは無い
+soldiers are trained as squads at the BARRACKS. their cards are on the INFANTRY tab	兵は「兵舎」で分隊として訓練する。カードは「歩兵」タブにある
+in FRONTLINES it costs 150 supply and 3 MEN	「フロントライン」では補給150、兵員3
+they build defences and tunnels 10% quicker, and the engineer mends the tracks of a vehicle	防御施設とトンネルを1割速く造り、工兵は車両の履帯を直す
+they break under fire sooner than other squads	他の分隊より早く射撃で崩れる
+the squad has three soldiers, an engineer and two riflemen with 3 magazines each. it is the cheapest squad	分隊は3人で、工兵1人と、弾倉3本ずつの小銃兵2人。一番安い分隊
+TRAINED AT THE	訓練する建物
+in FRONTLINES it costs 375 supply and 5 MEN	「フロントライン」では補給375、兵員5
+machine gunners also fire at helicopters	機関銃手はヘリも撃つ
+each gunner has a PKM with a 100 round belt and takes 6.2 seconds to reload	各射手は100発の弾帯付きのPKMを持ち、装填に6.2秒かかる
+the team has five soldiers. two are machine gunners, one is a rifleman and two are support soldiers who carry ammunition crates	班は5人。機関銃手2人、小銃兵1人、弾薬箱を運ぶ支援兵2人
+in FRONTLINES it costs 450 supply and 9 MEN	「フロントライン」では補給450、兵員9
+in a skirmish it trains in about 40 seconds at one barracks	スカーミッシュでは、兵舎1つで約40秒で訓練できる
+the medic treats a wounded soldier in about 6 seconds, half the time anyone else takes	衛生兵は負傷兵を約6秒で手当てする。他の兵の半分の時間
+the West carries M4 rifles. the East and the REBELS carry AK rifles	西は M4 小銃、東と反乱軍は AK 小銃を持つ
+the squad has nine soldiers. five are riflemen, and the others are an RPG gunner, a medic, a marksman and a support soldier who carries an ammunition crate	分隊は9人。小銃兵5人と、RPG射手・衛生兵・選抜射手・弾薬箱を運ぶ支援兵が1人ずつ
+in FRONTLINES it costs 320 supply and 2 MEN	「フロントライン」では補給320、兵員2
+an ammunition crate refills its missiles	弾薬箱でミサイルを補充する
+it fires only at aircraft. its reach is 26 to 160 m, and 208 m from a roof	航空機だけを撃つ。射程は26〜160 m、屋上からなら208 m
+the team has two soldiers. the gunner has a Verba launcher and 2 missiles, and the other is a rifleman	班は2人。射手は Verba 発射機とミサイル2発を持ち、もう1人は小銃兵
+in FRONTLINES it costs 450 supply and 3 MEN	「フロントライン」では補給450、兵員3
+every side pays the same 1000 supply for it, and no discount applies	どの陣営も同じ補給1000で、値引きは効かない
+the number two fetches 2 more missiles from a base or an ammo truck	副射手が拠点か弾薬トラックからミサイルをあと2発取ってくる
+it fires at helicopters only when you order it to	ヘリを撃つのは命令した時だけ
+SET UP, from the ORDERS menu or its card, takes 20 seconds. packing up takes 7 seconds and a reload 6	「命令」メニューかカードの「設置」に20秒かかる。撤収は7秒、装填は6秒
+in a skirmish 80% of its missiles hit, and a hit destroys the vehicle 95% of the time	スカーミッシュではミサイルの80%が命中し、命中すれば95%の確率で車両を破壊する
+it fires at vehicles from 32 to 200 m, and twice as far from a roof. the missile comes down onto the roof of the vehicle	32〜200 mの車両を撃ち、屋上からならその2倍まで届く。ミサイルは車両の屋根に上から落ちる
+the team has three soldiers. the gunner and his number two have a Spike missile launcher and 2 missiles, and the third is a rifleman	班は3人。射手と副射手が Spike ミサイル発射機とミサイル2発を持ち、3人目は小銃兵
+in FRONTLINES it costs 300 supply and 3 MEN	「フロントライン」では補給300、兵員3
+FIRE A ROCKET and a click on a spot has the nearest RPG gunner fire one rocket there, even on HOLD FIRE. its key is on the ORDERS page of CONTROLS	「ロケットを撃つ」で場所をクリックすると、一番近いRPG射手がそこへロケットを1発撃つ。「射撃待て」でも撃つ。キーは「操作」の「命令」のページにある
+each RPG gunner carries 4 rockets. he fires on his own at vehicles from 11 to 58 m, out to 90 m at a vehicle that has stopped, and twice as far from a roof	RPG射手は1人ロケット4発を持つ。11〜58 mの車両には自分から撃ち、止まっている車両なら90 mまで、屋上からならその2倍まで撃つ
+the team has three soldiers, two RPG gunners and a rifleman	班は3人。RPG射手2人と小銃兵1人
+DEFEND does not sell them. in FRONTLINES they cost 900 and land on your own ground, up to 150 m behind your front line	「防衛」では売っていない。「フロントライン」では900で、自軍の地面の前線から150 m後方までの所に降りる
+the West and the East can have one team at a time	西と東は一度に1班まで持てる
+click the card, then click a spot within 400 m of one of your bases. they come down by parachute. right click or ESC cancels	カードをクリックし、自分の拠点のどれかから400 m以内の場所をクリックする。パラシュートで降りてくる。右クリックかESCで取り消す
+each carries 10 magazines, 4 grenades and 2 smoke grenades. they never surrender and never break	各自が弾倉10本・手榴弾4個・発煙弾2個を持つ。降伏せず、崩れることも無い
+the team has five soldiers at the top rank. they are a leader, a machine gunner, a sniper, an RPG gunner and a drone operator	班は最高階級の5人。班長、機関銃手、狙撃手、RPG射手、ドローン操縦士
+in FRONTLINES it is the RECON SQUAD and costs 300 supply and 2 MEN	「フロントライン」では「偵察分隊」で、補給300、兵員2
+the West and the East can train it only while they have a RESEARCH building standing	西と東は「研究」の建物が立っている間だけ訓練できる
+DRONE and a click sends the scout drone there, 35 m up, seeing 100 m around it for 180 seconds. the sniper fires at what it finds out to 196 m. RECALL brings it back	「ドローン」で場所をクリックすると、偵察ドローンがそこの上空35 mへ行き、周り100 mを180秒見張る。狙撃手は見つけたものを196 mまで撃つ。「呼び戻す」で戻す
+SCOPE puts you behind the thermal sight. the mouse aims and a click fires. the range is set 25 m at a time, and the laser reads it for you. the keys are on the THROUGH THE SCOPE page of CONTROLS	「スコープ」で熱線暗視照準器を覗く。マウスで狙い、クリックで撃つ。距離は25 mずつ合わせ、レーザーが測ってくれる。キーは「操作」の「スコープ越しに」のページにある
+STEALTH keeps them hidden and OPEN FIRE lets them shoot	「ステルス」で隠れたままにし、「撃ち方始め」で撃たせる
+the pair is a sniper with a bolt action magnum rifle and a spotter with a suppressed rifle. both wear ghillie suits	狙撃手(ボルトアクションのマグナム小銃)と、観測手(消音小銃)のペア。2人ともギリースーツを着ている
+in FRONTLINES it costs 350 supply and 4 MEN	「フロントライン」では補給350、兵員4
+select the operator and press FLY IT YOURSELF to fly a drone by hand. one drone flies at a time, and he does not fight while it is up. the keys are on the FLYING A DRONE page of CONTROLS	操縦士を選んで「自分で操縦する」を押すと、ドローンを手で飛ばせる。飛ぶのは一度に1機で、飛ばしている間は戦わない。キーは「操作」の「ドローン操縦中」のページにある
+the operator carries 4 FPV drones. select him and right click the ground to send his drones to that area. they go for vehicles first, and a battery lasts 82 seconds	操縦士はFPVドローン4機を持つ。選択して地面を右クリックすると、その一帯にドローンを送る。まず車両を狙い、バッテリーは82秒持つ
+the team has four soldiers. they are a marksman, a drone operator and two riflemen	班は4人。選抜射手、ドローン操縦士、小銃兵2人
+he brings the wounded and the dead back to the tent, and the wounded are treated there	負傷者と戦死者をテントへ運び、負傷者はそこで手当てされる
+a medevac is one stretcher bearer, trained at the MEDIC TENT	医療搬送は担架兵1人で、「医療テント」で訓練する
+in FRONTLINES it is MORTARS and costs 450 supply and 4 MEN, with 72 rounds	「フロントライン」では「迫撃砲」で、補給450、兵員4、弾72発
+re-arming takes 3 ammunition crates	再補給には弾薬箱3つが要る
+they fire on their own when they stand still. with them held, right click an enemy, a vehicle, a building or a base for a fire mission	止まっていれば自分から撃つ。選択した状態で敵・車両・建物・拠点を右クリックすると射撃任務になる
+their reach is 42 to 210 m. in a skirmish it is 420 m, and in FRONTLINES it is 80 to 1400 m	射程は42〜210 m。スカーミッシュでは420 m、「フロントライン」では80〜1400 m
+the section has four soldiers with two 60 mm mortars, each with its gunner and an ammunition bearer	班は4人で、60 mm迫撃砲2門。それぞれに射手と弾薬手が付く
+in FRONTLINES it costs 500 supply and 6 MEN	「フロントライン」では補給500、兵員6
+to repair a building, right click it with an engineer held. on a vehicle, hold the right mouse button and pick REPAIR. the whole squad goes	建物を直すには、工兵を持った状態でそれを右クリックする。車両なら右ボタンを押したまま「修理」を選ぶ。分隊全員が行く
+they dig 2.5 times as fast as other soldiers	他の兵の2.5倍の速さで掘る
+they repair the buildings and vehicles near them on their own, within 60 m of where you sent them. an engineer repairs as fast as three other soldiers	送った場所から60 m以内の建物と車両を自分で修理する。工兵1人は他の兵3人分の速さで直す
+the squad has six soldiers, four engineers and two riflemen	分隊は6人。工兵4人と小銃兵2人
+BUILDING THEM	造り方
+DEFEND sells the fighting vehicles of each side and the digger at the table price. they arrive at your end of the map	「防衛」では各陣営の戦闘車両と掘削機を表の値段で売っている。マップの自分側の端に届く
+in FRONTLINES vehicles are trained at a main base, under TRAIN. the prices are on each page here	「フロントライン」では、車両は本拠地の「訓練」で用意する。値段はここの各ページにある
+a vehicle with no armour, such as a pickup or a lorry, takes four times the damage	ピックアップやトラックのような装甲の無い車両は、4倍のダメージを受ける
+rifle fire does nothing to a vehicle. machine guns can hurt helicopters	小銃弾は車両に効かない。機関銃はヘリに効く
+a hit on the front of armour can glance off, and every glance makes the next one less likely	装甲の正面への命中は弾かれることがあり、弾かれるたびに次は弾かれにくくなる
+a hit on the side of a vehicle does 1.5 times the damage of a hit on the front, and a hit from behind 3 times	車両の側面への命中は正面の1.5倍、後ろからは3倍のダメージ
+the West and the East need a RESEARCH building standing to build tanks. the REBELS have none, so their tank is open to them from the start	西と東は、戦車を造るのに「研究」の建物が要る。反乱軍には無いので、戦車は最初から開いている
+every barracks or factory you have standing takes 2% off the price, up to 20%. the supply lorry and the Scud keep their price	立っている兵舎か工場1つごとに値段が2%下がり、最大20%。補給トラックとスカッドは値段が変わらない
+in a skirmish and in the INFANTRY mode armour costs twice its table price. the prices on these pages are the skirmish prices	スカーミッシュと「歩兵」モードでは、装甲車両は表の値段の2倍。このページの値段はスカーミッシュの値段
+vehicles are built at the FACTORY. their cards are on the ARMOUR tab	車両は「工場」で造る。カードは「装甲」タブにある
+it can be built only while you have a RESEARCH building standing, and costs 240 supply. in FRONTLINES it costs 800 supply and 2 MEN	「研究」の建物が立っている間だけ造れ、補給240。「フロントライン」では補給800、兵員2
+right click the water and in about twenty seconds it lays a bridge of 32 to 37.5 m. on its own it bridges a supply road the river cuts	水面を右クリックすると、約20秒で32〜37.5 mの橋を架ける。川で切れた補給路には、自分から橋を架ける
+on a map with a river the factory also builds the bridge tank, a bridge layer on a Leopard 2 hull with a crew of two and no gun	川のあるマップでは、工場で架橋戦車も造れる。レオパルト2の車体に架橋装置を載せたもので、乗員2人、砲は無い
+in FRONTLINES it costs 1100 supply and 1 MEN	「フロントライン」では補給1100、兵員1
+it is built at the factory or at a base. DEFEND sells it too	工場か拠点で造る。「防衛」でも売っている
+it has a crew of one and no gun. two rockets destroy it	乗員1人で、武器は無い。ロケット2発で壊れる
+it digs trenches and puts up buildings faster than soldiers do. draw a line or right click a site	兵より速く塹壕を掘り、建物を建てる。線を描くか、建設予定地を右クリックする
+BUILT AT THE	造る建物
+DEFEND sells it as the AMMO DROP. in FRONTLINES it costs 600 supply and 2 MEN	「防衛」では「弾薬投下」として売っている。「フロントライン」では補給600、兵員2
+two rockets destroy it	ロケット2発で壊れる
+it parks where you send it and hands out ammunition. it holds six crates and drives back to refill when it is down to one	送った場所に止まって弾薬を配る。弾薬箱を6つ積み、残り1つになると補充に戻る
+the West drives an M113 and the East and the REBELS an MT-LB, with no crew and no gun	西は M113、東と反乱軍は MT-LB を使う。乗員も武器も無い
+it is bought at a base, and a base can put a second lorry on its road	拠点で買う。拠点はその道に2台目のトラックを走らせられる
+it has no crew and no gun, and it can carry twelve soldiers. one rocket destroys it	乗員も武器も無く、兵12人を運べる。ロケット1発で壊れる
+every side has the lorry. the REBELS drive a pickup or an old flatbed	どの陣営もトラックを持つ。反乱軍はピックアップか古い平台トラック
+drive it in close and press DETONATE on its card. the blast is twice the blast of a TOS rocket	近くまで走らせ、カードの「起爆」を押す。爆発はTOSのロケットの2倍
+the REBELS have the land drone, a robot that carries two mortar bombs and no crew	反乱軍は陸上ドローンを持つ。迫撃砲弾2発を積んだ無人のロボット
+it has no armour, and one rocket destroys it	装甲は無く、ロケット1発で壊れる
+a driver and three soldiers ride in it, two of them standing in the back. all three shoot on the move	運転手と兵3人が乗り、うち2人は荷台に立つ。3人とも走りながら撃つ
+the REBELS have the 4x4, the fastest vehicle on the ground	反乱軍は4x4を持つ。地上で一番速い車両
+the gun reaches 78 m at the ground and 112 m at aircraft	機関銃は地上へ78 m、航空機へ112 m届く
+it has a crew of two, and two more soldiers ride in the bed	乗員2人で、荷台にあと2人乗る
+the REBELS have the technical, a fast pickup with a twin gun in the back	反乱軍はテクニカルを持つ。荷台に連装機関銃を積んだ速いピックアップ
+in FRONTLINES 2 KOZAK-5 + RIFLES costs 1850 supply and 2 MAXXPRO + RIFLES costs 1950, with 13 MEN each	「フロントライン」では「2 KOZAK-5 + RIFLES」が補給1850、「2 MAXXPRO + RIFLES」が1950で、どちらも兵員13
+a mine stops it but does not destroy it. it takes three rockets on the front	地雷で止まるが壊れはしない。正面ならロケット3発が要る
+its heavy machine gun reaches 84 m and also fires at aircraft	重機関銃は84 m届き、航空機も撃つ
+it has a crew of two and carries four crates of ammunition, with seven soldiers inside the MRAP of the West and eight inside the MRAP of the East	乗員2人で弾薬箱4つを積み、西のMRAPには兵7人、東のMRAPには兵8人が乗る
+the West and the East each have an MRAP, a mine resistant armoured truck	西と東はそれぞれMRAP(耐地雷装甲トラック)を持つ
+in FRONTLINES CARRIERS are two of them for 1300 supply and 4 MEN	「フロントライン」では「輸送車」が2台で補給1300、兵員4
+three rockets on the front destroy it, two on the side or one from behind	正面ならロケット3発、側面なら2発、後ろからなら1発で壊れる
+it can carry the wounded, prisoners, ammunition or a squad	負傷者・捕虜・弾薬・分隊1つを運べる
+it has no gun and a crew of two. it carries ten inside, and four ride on the roof of the M113 and six on the MT-LB	武器は無く、乗員2人。中に10人乗り、屋根にはM113なら4人、MT-LBなら6人乗る
+the West drives the M113 and the East the MT-LB. the REBELS have none	西は M113、東は MT-LB を使う。反乱軍には無い
+INFANTRY FIGHTING VEHICLE	歩兵戦闘車
+WHEELED CARRIER	装輪輸送車
+in FRONTLINES the MECH SQUAD is a fighting vehicle with its soldiers. it costs 1700 supply and 17 MEN, and there the cannon reaches 154 m and the missile 288 m	「フロントライン」の「機械化分隊」は、戦闘車両とその兵。補給1700、兵員17で、そこでは機関砲が154 m、ミサイルが288 m届く
+in a skirmish the missile reaches 162 m and one in four goes wide	スカーミッシュではミサイルは162 m届き、4発に1発は外れる
+the BMP-3 also has a 100 mm gun that reaches 125 m	BMP-3 は125 m届く100 mm砲も持つ
+it carries 4 missiles that reach 18 to 180 m. it fires them only when it has stopped, and it stands still while it guides one	18〜180 m届くミサイルを4発積む。撃つのは止まっている時だけで、誘導中は動かない
+the cannon reaches 96 m and fires 30 rounds before a 9 second reload. against armour it does half damage, so it takes twenty rounds into the front of a tank	機関砲は96 m届き、30発撃つと9秒の装填。装甲には半分のダメージなので、戦車の正面には20発要る
+each has a crew of three and carries ten inside. four ride on the roof of the Bradley and six on the BMP	どちらも乗員3人で、中に10人乗る。屋根にはブラッドレーなら4人、BMPなら6人乗る
+the West has the M2A3 Bradley and the East the BMP-3	西は M2A3 ブラッドレー、東は BMP-3 を持つ
+in FRONTLINES the MOTOR SQUAD is a carrier with its soldiers. it costs 1400 supply and 17 MEN	「フロントライン」の「自動車化分隊」は、輸送車とその兵。補給1400、兵員17
+neither gun can hurt a tank. three rockets on the front destroy either one, two on the side or one from behind	どちらの銃も戦車には効かない。どちらも正面ならロケット3発、側面なら2発、後ろからなら1発で壊れる
+the BTR has a 14.5 mm gun that reaches 98 m and a machine gun beside it. its gun also hurts carriers, fighting vehicles and air defence	BTR は98 m届く14.5 mm機関銃と、その横の機関銃を持つ。この機関銃は輸送車・戦闘車両・防空車両にも効く
+the Stryker has a remote 12.7 mm machine gun that reaches 92 m and hurts light vehicles	ストライカーは92 m届く遠隔操作の12.7 mm機関銃を持ち、軽車両に効く
+each has a crew of three, carries ten inside and has six riding on the roof. the soldiers get out at the back of the Stryker and at the sides of the BTR	どちらも乗員3人で、中に10人、屋根に6人乗る。兵はストライカーなら後ろから、BTRなら横から降りる
+the West has the M1130 Stryker and the East the BTR-80	西は M1130 ストライカー、東は BTR-80 を持つ
+EVERY TANK	すべての戦車
+the M1A2 for the West and the T-90M for the East	西は M1A2、東は T-90M
+the REBELS field the T-72, built at their own factory. it has a crew of three, and six soldiers can ride on its roof	反乱軍は自前の工場で造る T-72 を使う。乗員3人で、屋根に兵6人が乗れる
+the East fields the T-90. it has a crew of three, and six soldiers can ride on its roof	東は T-90 を使う。乗員3人で、屋根に兵6人が乗れる
+the West fields the Leopard 2A7V. it has a crew of four, and four soldiers can ride on its roof	西はレオパルト 2A7V を使う。乗員4人で、屋根に兵4人が乗れる
+in FRONTLINES a tank costs 1600 supply and 3 MEN. there its gun reaches 168 m at soldiers and 384 m at vehicles	「フロントライン」では戦車は補給1600、兵員3。そこでの主砲の射程は兵へ168 m、車両へ384 m
+in a skirmish tanks and fighting vehicles see 15% less far	スカーミッシュでは、戦車と戦闘車両の視界が15%短い
+the West and the East can build a tank only while they have a RESEARCH building standing	西と東は「研究」の建物が立っている間だけ戦車を造れる
+three rockets on the front destroy a tank, two on the side or one from behind. a hit on the front can glance off	戦車は正面ならロケット3発、側面なら2発、後ろからなら1発で壊れる。正面への命中は弾かれることがある
+two shells into the front destroy a tank, or one from behind	戦車は正面に砲弾2発、後ろからなら1発で壊れる
+the main gun reaches 105 m at soldiers and buildings and 240 m at vehicles. the machine gun beside it reaches 70 m	主砲は兵と建物へ105 m、車両へ240 m届く。横の機関銃は70 m届く
+a tank carries 24 shells and reloads in 13.5 seconds	戦車は砲弾24発を積み、装填に13.5秒かかる
+in FRONTLINES it costs 1500 supply and 3 MEN	「フロントライン」では補給1500、兵員3
+the Kub carries three missiles and fires two at each aircraft, 2.6 seconds apart. they reach 44 to 260 m, and it locks on at 370 m	Kub はミサイル3発を積み、航空機1機に2.6秒おきに2発撃つ。射程は44〜260 mで、370 mでロックオンする
+the Gepard has twin 35 mm guns with 640 rounds that reach 9 to 230 m, and it reloads in 36 seconds. with nothing in the air it fires at soldiers within 120 m and keeps a quarter of its rounds	ゲパルトは640発の35 mm連装機関砲を持ち、射程は9〜230 m、装填に36秒。空に何もいなければ120 m以内の兵を撃ち、弾の4分の1は残しておく
+each has a crew of three. three rockets on the front destroy either one	どちらも乗員3人。どちらも正面ならロケット3発で壊れる
+the West has the Gepard, FLAKPANZER on its card, and the East the Kub. the REBELS have none	西はゲパルト(カードでは「対空戦車」)、東は Kub を持つ。反乱軍には無い
+WHERE THEY COME FROM	手に入れる場所
+in FRONTLINES the HELIPAD needs no research, and the build cards sell the five air strikes. artillery and helicopters are trained at a main base, under TRAIN	「フロントライン」では「ヘリパッド」に研究が要らず、建設カードで5種の航空攻撃を売っている。砲とヘリは本拠地の「訓練」で用意する
+DEFEND sells no aircraft and no strikes	「防衛」では航空機も航空攻撃も売っていない
+the INFANTRY mode has no artillery, rockets, helicopters or air strikes. it still has the one-way drone	「歩兵」モードには砲・ロケット・ヘリ・航空攻撃が無い。片道ドローンはある
+in a skirmish artillery, rockets and mortars reach twice as far as in the other modes	スカーミッシュでは、砲・ロケット・迫撃砲の射程が他のモードの2倍
+the REBELS have no HELIPAD, so they have no aircraft and no air strikes. they have rockets, the SCUD and the one-way drone	反乱軍には「ヘリパッド」が無いので、航空機も航空攻撃も無い。ロケット、スカッド、片道ドローンはある
+the HELIPAD can be built only while you have a RESEARCH building standing, and it cannot stand on a hill. each one holds one aircraft at a time	「ヘリパッド」は「研究」の建物が立っている間だけ建てられ、丘の上には建てられない。それぞれ一度に1機を置ける
+their cards are on the ARMOUR tab. artillery and rockets are built at the FACTORY, and helicopters and air strikes need a HELIPAD	カードは「装甲」タブにある。砲とロケットは「工場」で造り、ヘリと航空攻撃には「ヘリパッド」が要る
+HOWITZER	榴弾砲
+no discount applies to its price	値引きは効かない
+it re-arms only at a base, in 120 seconds and 20 crates. one rocket destroys it	再補給は拠点でだけ、120秒と弾薬箱20。ロケット1発で壊れる
+it reaches from about 110 m to 182 m, and 364 m in a skirmish. everyone within 59 m of the hit dies, and nobody past 98 m is hurt	射程は約110〜182 m、スカーミッシュでは364 m。着弾点から59 m以内は全員死に、98 mより外は無傷
+from the click to the launch takes about 41 seconds	クリックから発射まで約41秒
+the REBELS can have one SCUD at a time, a launcher with one missile and a crew of three	反乱軍は一度にスカッドを1基持てる。ミサイル1発の発射機で、乗員3人
+re-arming takes 12 seconds and 2 crates. one rocket destroys it	再補給は12秒と弾薬箱2。ロケット1発で壊れる
+it aims by turning the whole truck. its reach is 136 m, or 272 m in a skirmish. its rockets land more than twice as wide as the rockets of a Grad	トラックごと向きを変えて狙う。射程は136 m、スカーミッシュでは272 m。ロケットはグラートの2倍以上に散らばって落ちる
+the REBELS have the KATYUSHA, seven rockets on an old truck, with a crew of three	反乱軍はカチューシャを持つ。古いトラックにロケット7発を載せたもので、乗員3人
+in FRONTLINES it costs 6000 supply and 3 MEN, and it reaches 220 m	「フロントライン」では補給6000、兵員3で、射程は220 m
+re-arming takes 45 seconds and 10 crates. it can be built only while a RESEARCH building stands	再補給は45秒と弾薬箱10。「研究」の建物が立っている間だけ造れる
+if it is destroyed with two or more rockets still on it, it explodes and leaves no wreck	ロケットが2発以上残ったまま破壊されると爆発し、残骸も残らない
+it reaches about 50 to 110 m, and 188 m in a skirmish	射程は約50〜110 m、スカーミッシュでは188 m
+right click it, click a place for each rocket, then press FIRE	右クリックし、ロケット1発ごとに場所をクリックしてから「射撃」を押す
+the East has the TOS-1A, 24 thermobaric rockets on a T-72 hull, with a crew of three	東は TOS-1A を持つ。T-72 の車体にサーモバリック・ロケット24発を載せたもので、乗員3人
+in FRONTLINES GRADS are two of them for 2600 supply and 6 MEN	「フロントライン」の「グラート」は2両で補給2600、兵員6
+re-arming takes 30 seconds and 6 crates at a base or at an ammo truck that has stopped, and a minute in a skirmish	再補給は、拠点か止まっている弾薬トラックで30秒と弾薬箱6。スカーミッシュでは1分
+it reaches 45 to 170 m, and 272 m in a skirmish	射程は45〜170 m、スカーミッシュでは272 m
+FIRE MISSION and a drag draw the circle to hit. it has 30 rockets and fires two a second. it goes back to re-arm on its own and returns to the circle until you give it another order	「射撃任務」でドラッグして狙う円を描く。ロケット30発を持ち、1秒に2発撃つ。自分で再補給に戻り、別の命令を出すまで円へ戻ってくる
+the East has the Grad, a rocket launcher with a crew of three	東はグラートを持つ。乗員3人のロケット砲
+it can be built only while a RESEARCH building stands. in FRONTLINES two guns cost 3000 supply and 8 MEN	「研究」の建物が立っている間だけ造れる。「フロントライン」では2門で補給3000、兵員8
+re-arming takes 58 seconds and 10 crates. two rockets destroy it	再補給は58秒と弾薬箱10。ロケット2発で壊れる
+a load is 12 rounds, or 14 in a skirmish, and it fires one every 11 seconds. it reaches 72 to 260 m, and 520 m in a skirmish	1回の弾は12発(スカーミッシュでは14発)で、11秒に1発撃つ。射程は72〜260 m、スカーミッシュでは520 m
+right click to set it down, then right click again to draw the area to hit. setting up takes 7.4 seconds and packing up 13	右クリックで下ろし、もう一度右クリックで撃つ範囲を描く。展開に7.4秒、撤収に13秒
+the West has the M119 HOWITZER, a towed 105 mm gun behind its truck, with a crew of three	西は「M119 榴弾砲」を持つ。トラックで牽引する105 mm砲で、乗員3人
+in FRONTLINES it costs 3000 supply and 3 MEN	「フロントライン」では補給3000、兵員3
+two rockets bring it down	ロケット2発で落ちる
+it carries twelve soldiers and lowers them on ropes	兵12人を乗せ、ロープで降ろす
+the West flies the UH-60. it has a crew of four and two door guns that reach 88 m	西は UH-60 を飛ばす。乗員4人で、88 m届くドアガン2挺を持つ
+FROM THE	出す建物
+in FRONTLINES it costs 6000 supply and 3 MEN	「フロントライン」では補給6000、兵員3
+give it a FIRE MISSION and draw a circle. it pulls up 150 to 260 m out and fires all forty into the circle	「射撃任務」を与えて円を描く。150〜260 m手前で機首を上げ、40発すべてを円内に撃ち込む
+the East flies the KA-52. it has a crew of two, 40 rockets and no gun	東は KA-52 を飛ばす。乗員2人、ロケット40発で、機関砲は無い
+it re-arms on its pad in a minute, for 400 supply	ヘリパッドで1分、補給400で再補給する
+two RPG rockets bring either one down. each carries two salvos of flares a sortie	どちらもRPGのロケット2発で落ちる。1回の出撃でフレアを2回分持つ
+the Hind has a crew of three, 16 rockets fired 8 a pass from 26 to 145 m, and a chin gun that reaches 96 m. it can also carry twelve soldiers and lower them on ropes	ハインドは乗員3人、1回の攻撃で8発ずつ26〜145 mに撃つロケット16発と、96 m届く機首の機関砲を持つ。兵12人を乗せてロープで降ろすこともできる
+the AH-64 has a crew of two, 38 rockets that reach 160 m, 8 Hellfire missiles against armour and a gun that reaches 125 m	AH-64 は乗員2人、160 m届くロケット38発、対装甲用のヘルファイア・ミサイル8発、125 m届く機関砲を持つ
+the West flies the AH-64 and the East the Hind	西は AH-64、東はハインドを飛ばす
+in FRONTLINES it costs 3000 supply	「フロントライン」では補給3000
+nobody on the ground can see them, and you see them only zoomed right in. they blow themselves up after a few minutes	地上の誰にも見えず、あなたにも最大までズームしないと見えない。数分で自爆する
+a B-52 drops anti-tank and anti-personnel mines along a lane you click	B-52 がクリックした帯に沿って対戦車地雷と対人地雷をまく
+in FRONTLINES it costs 5000 supply	「フロントライン」では補給5000
+the fire kills everyone inside it, including soldiers in trenches and houses. the houses catch fire. the first point must be in sight	炎は中にいる全員を、塹壕や家の中の兵も含めて殺す。家は燃える。最初の点は見えている所である必要がある
+the jet drops two napalm canisters along a line you click, a strip of fire about 111 by 25 m	ジェット機がクリックした線に沿ってナパーム弾2発を落とし、約111×25 mの炎の帯を作る
+red smoke goes up on the mark. its blast kills 2.6 times as far out as a B-52 bomb	目印に赤い煙が上がる。爆発の致死範囲は B-52 の爆弾の2.6倍
+the jet drops one guided bomb on a marker you put down where your soldiers can see now	ジェット機が、今味方の兵から見えている所に置いた目印へ誘導爆弾を1発落とす
+one jet flies at a time. in FRONTLINES it costs 3000 supply	飛べるのは一度に1機。「フロントライン」では補給3000
+it fires two missiles at the vehicles in the ring, and a missile destroys any vehicle it hits. with no vehicle there it strafes the soldiers with its cannon	輪の中の車両にミサイル2発を撃ち、ミサイルは当たった車両を必ず破壊する。車両がいなければ機関砲で兵を掃射する
+the West calls in an A-10 and the East a Su-35, onto a 40 m ring on ground you can see	西は A-10、東は Su-35 を呼び、見えている地面の40 mの輪を攻撃させる
+the first click is where the first bombs fall, and it must be in sight. the second click sets the heading. ESC keeps the strike for later	1回目のクリックが最初の爆弾の落ちる所で、見えている必要がある。2回目のクリックで飛ぶ向きを決める。ESCで攻撃を後に取っておく
+a B-52 drops ten bombs along a lane 44 m wide	B-52 が幅44 mの帯に沿って爆弾10発を落とす
+a strike needs a HELIPAD, and no discount applies to its price	攻撃には「ヘリパッド」が要り、値引きは効かない
+the drone operator carries 4 FPV drones. he is on the RECON AND SNIPERS page of SOLDIERS	ドローン操縦士はFPVドローン4機を持つ。「兵士」の「偵察と狙撃」のページにある
+the INFANTRY mode has the one-way drone. FRONTLINES has no one-way drone	「歩兵」モードには片道ドローンがある。「フロントライン」には無い
+machine guns can bring it down	機関銃で撃ち落とせる
+it needs no building and no research. it costs 1000 supply, paid when you aim, and at most three are in the air at once	建物も研究も要らない。補給1000で、狙った時に払う。同時に飛べるのは3機まで
+it flies in low and crashes into what you aimed at. its blast is as strong as a heavy artillery shell, and a hit that locks on destroys a vehicle	低く飛んで狙ったものに突っ込む。爆発は重砲の砲弾と同じ強さで、ロックオンして当たれば車両を破壊する
+the East and the REBELS can send a drone at a vehicle, a building or one floor of it, or the ground, anywhere you can see	東と反乱軍は、見えている所ならどこでも、車両、建物かその1つの階、地面にドローンを送れる
+SELECTING	選択
+you can give orders while the game is paused	一時停止中も命令は出せる
+the keys are on the SQUADS AND GROUPS page of CONTROLS	キーは「操作」の「分隊とグループ」のページにある
+SQUAD OR GROUP 1 to 10 selects that squad or group, and a second press moves the camera to it. with CTRL it remembers what you have selected under that number, and with SHIFT it adds to what you have selected	「分隊/グループ 1」〜10 でその分隊かグループを選択し、2回押すとカメラがそこへ移る。CTRLと一緒なら今の選択をその番号に覚え、SHIFTと一緒なら選択に加える
+BREAK UP THE SQUAD breaks up the squads you have selected	「分隊を解散」で、選択中の分隊を解散する
+MAKE A SQUAD turns the selected soldiers into squads of up to 12. vehicles selected on their own become a group	「分隊を作る」で、選択中の兵を最大12人ずつの分隊にする。車両だけを選んでいればグループになる
+click empty ground to let go of everyone	何も無い地面をクリックすると全員の選択を解除する
+double click a soldier or a vehicle to select every unit of the same kind on the screen	兵か車両をダブルクリックすると、画面上の同じ種類のユニットをすべて選択する
+CTRL and a click adds a squad or takes it out. SHIFT and a click adds one soldier or takes him out	CTRL+クリックで分隊を加える/外す。SHIFT+クリックで兵1人を加える/外す
+drag a box to select every squad it touches and the vehicles inside it. with ALT the box takes only the soldiers inside it	枠をドラッグすると、枠に触れた分隊すべてと枠内の車両を選択する。ALTと一緒なら枠内の兵だけを選ぶ
+click one of your vehicles to select it. a vehicle that belongs to a squad brings its squad with it	自軍の車両をクリックすると選択する。分隊に属する車両なら、その分隊も一緒に選ばれる
+click a soldier to select his whole squad. ALT and a click selects that soldier alone	兵をクリックするとその分隊全体を選択する。ALT+クリックでその兵だけを選ぶ
+STOP has the selected soldiers and vehicles hold where they are. a soldier who is treating the wounded, manning a gun, digging or fetching ammunition carries on with it. its key is on the ORDERS page of CONTROLS	「停止」で、選択中の兵と車両をその場で止める。負傷者の手当て、銃に就く、掘る、弾薬を取りに行く、をしている兵はそれを続ける。キーは「操作」の「命令」のページにある
+it lasts until the next order. press SECURE again to end it	次の命令まで続く。もう一度「確保」を押すと終わる
+the soldiers clear the area, then hold it from posts. with three or more, two of them walk to the far side of it every 40 seconds	兵はその一帯を掃討し、持ち場からそこを守る。3人以上なら、40秒ごとに2人が反対側まで見回る
+SECURE on the card, then a click, gives the squad an area to hold. the mouse wheel makes the circle larger or smaller, and a click on a house makes the house the area	カードの「確保」を押してクリックすると、分隊に守る一帯を与える。マウスホイールで円の大きさを変え、家をクリックするとその家が守る範囲になる
+every squad starts on DEFAULT ASSAULT, where a right click is a plain move. pick another assault play and a right click becomes an ATTACK MOVE. the plays are on the bar at the foot of the screen while one squad is selected	どの分隊も「既定の強襲」で始まり、右クリックはただの移動。別の強襲のやり方を選ぶと、右クリックが「攻撃移動」になる。分隊を1つ選んでいる間、やり方は画面下のバーにある
+a base or a flag is taken when it changes hands. a house is taken when a soldier is inside and no enemy is left in or near it, and open ground when it has been quiet for a few seconds	拠点や旗は持ち主が変わった時に取ったことになる。家は兵が中にいて、中にも近くにも敵が残っていない時、開けた地面は数秒静かになった時
+on ATTACK MOVE a squad fights what it meets on the way, and covers the last 55 m in bounds	「攻撃移動」の分隊は途中で出会った敵と戦い、最後の55 mは躍進で進む
+a plain right click clears the route	ただの右クリックでルートを消す
+SHIFT or ALT and a right click adds a waypoint. a soldier, a vehicle or a squad can have up to 8	SHIFTかALTと右クリックでウェイポイントを足す。兵・車両・分隊それぞれ8つまで
+vehicles park in a ring around the click	車両はクリックした所の周りに輪になって止まる
+once there, a soldier holds the spot. he looks for cover within 11 m only when he is in danger	着いた兵はその場所を守る。11 m以内の遮蔽を探すのは危ない時だけ
+on a move soldiers do not stop to fight. under fire they drop and get up again within a few seconds, and an enemy seen within 18 m gets a short burst before they run on	移動中の兵は止まって戦わない。撃たれると伏せ、数秒で起き上がる。18 m以内に見えた敵には短く撃ってから走り続ける
+a squad selected whole marches there in its shape. other soldiers take cover if there is free cover within 4 m of the click, and stand in the open if there is none	分隊を丸ごと選んでいれば、その隊形でそこへ進む。それ以外の兵は、クリックした所から4 m以内に空いた遮蔽があればそこに隠れ、無ければ開けた所に立つ
+right click the ground to send the selected soldiers and vehicles there	地面を右クリックすると、選択中の兵と車両をそこへ送る
+THE TOOLS ON THE CARD	カードの道具
+THE RIGHT DRAG	右ドラッグ
+the REBELS also have AMBUSH. their soldiers hide in cover, and the enemy sees them only within 15 m. they open fire when the enemy is within 22 m	反乱軍には「待ち伏せ」もある。兵は遮蔽に隠れ、敵からは15 m以内でしか見えない。敵が22 m以内に来ると撃ち始める
+TACTICAL RETREAT has the squad fall back under smoke while its fire keeps the enemy down	「戦術的後退」で、射撃で敵を抑えながら煙の中を後退する
+BOUND moves the soldiers to where you press, while a drag from there sets the circle they fire on as they go	「躍進」で押した所へ兵を進め、そこからドラッグで進みながら撃つ円を決める
+BLOW WALL and a click on a wall blows a way through it	「壁を爆破」で壁をクリックすると、壁を爆破して通り道を作る
+CLEAR BUILDING lights up the doors and windows of the building under the pointer. click a door and the soldiers stack on it, look in, throw a grenade if they saw anyone and go in together. click a window and one of them throws a grenade through it	「建物を掃討」で、ポインターの下の建物の扉と窓が光る。扉をクリックすると、兵が扉の脇に並び、中を覗き、誰かいれば手榴弾を投げ、一斉に突入する。窓をクリックすると1人が窓から手榴弾を投げ込む
+ROCKET has a soldier with a launcher fire one rocket where you click, within 58 m, or 90 m at a vehicle that has stopped	「ロケット」で、発射機を持つ兵がクリックした所へロケットを1発撃つ。射程は58 m、止まっている車両なら90 m
+SMOKE and GRENADE have the nearest selected soldier who has one throw it where you click	「煙」「手榴弾」で、選択中の兵のうち持っている一番近い兵が、クリックした所へ投げる
+with only vehicles selected the drag parks them on the spot, facing the way you dragged	車両だけを選んでいる時は、ドラッグでその場に止め、ドラッグした向きを向かせる
+with one soldier selected he goes where you pressed and faces the way you dragged	兵を1人選んでいる時は、押した所へ行き、ドラッグした向きを向く
+with two or more soldiers selected, hold the right button and drag to draw a line. each soldier takes a place on it, in cover where the line crosses any, and faces across it	兵を2人以上選んでいる時は、右ボタンを押したままドラッグで線を描く。兵はそれぞれ線上に位置を取り、線が遮蔽を横切る所では遮蔽に入り、線の向こうを向く
+AUTO together with FIRE FREE gives them back to their own judgement	「自動」と「自由射撃」で、兵の判断に戻す
+under direct control a soldier never breaks or surrenders, and he throws a grenade only when you order it	直接指揮の兵は崩れず降伏もしない。手榴弾も命令した時しか投げない
+CROUCH, PRONE or HOLD FIRE put the selected soldiers under your direct control. they go to the exact spot you give them and hold there, and no other order moves them	「しゃがむ」「伏せ」「射撃待て」で、選択中の兵を直接指揮にする。指定した場所へ正確に行ってそこに留まり、他の命令では動かない
+STANCE on the ORDERS page of CONTROLS steps through the three	「操作」の「命令」のページの「姿勢」で、3つを順に切り替える
+AUTO, CROUCH and PRONE are on the card. AUTO leaves it to each soldier, and CROUCH keeps them on a knee when they stand still	「自動」「しゃがむ」「伏せ」はカードにある。「自動」は各兵に任せ、「しゃがむ」は止まっている時に膝をつかせる
+on HOLD FIRE soldiers fire only at a target you give them. a rocket you fire yourself is fired even on HOLD FIRE	「射撃待て」の兵は、指定した目標しか撃たない。自分で撃たせるロケットは「射撃待て」でも撃つ
+the fire button on the card reads FIRE FREE or HOLD FIRE, and a press gives the other. its key is HOLD FIRE, FIRE FREE on the ORDERS page of CONTROLS	カードの射撃ボタンは「自由射撃」か「射撃待て」と出ていて、押すともう一方になる。キーは「操作」の「命令」のページの「射撃待て/自由射撃」
+TRENCHES AND GUNS	塹壕と機関銃
+CLASSIC opens a command wheel on a right click on a selected soldier, with STAND, RETURN FIRE, SUPPRESS AREA, GET HIM and more	「クラシック」では、選択中の兵を右クリックすると命令ホイールが開き、「立つ」「反撃のみ」「区域を制圧」「捕まえろ」などがある
+OPTIONS has an Orders layout row, NEW or CLASSIC. NEW is the default, and these pages describe it	「オプション」に命令の配置の行があり、「新規」か「クラシック」。既定は「新規」で、このページはそれを説明している
+a helicopter with soldiers aboard waits for a click on where to lower them on ropes	兵を乗せたヘリは、ロープで降ろす場所のクリックを待つ
+DISMOUNT on the card, or a double click on the vehicle, gets everyone out	カードの「降車」か、車両のダブルクリックで全員を降ろす
+soldiers in a vehicle go where it goes and never get out by themselves	車両に乗った兵は車両と一緒に動き、自分からは降りない
+hold the right button on it for its menu, with TAKE COVER, MOUNT UP, REPAIR and DISMOUNT	車両の上で右ボタンを押したままにするとメニューが開き、「遮蔽」「乗車」「修理」「降車」がある
+right click your own vehicle to put the selected soldiers in it. they fill the inside, then the roof	自軍の車両を右クリックすると、選択中の兵を乗せる。まず車内、次に屋根が埋まる
+right click a tunnel hatch to send soldiers down or up	トンネルのハッチを右クリックすると、兵を降ろす/上げる
+right click a bunker of yours to man its firing slits	自軍の掩蔽壕を右クリックすると銃眼に就かせる
+right click an empty machine gun of yours and the nearest selected soldier within 46 m goes to it. right click a manned one to take its gunner off	空いている自軍の機関銃を右クリックすると、46 m以内の選択中の一番近い兵が就く。人が就いている機関銃を右クリックすると射手を外す
+soldiers sent along a trench they are in stay inside it. a click on open ground more than 3 m from it takes them out	今いる塹壕に沿って送った兵は塹壕の中に留まる。塹壕から3 m以上離れた開けた所をクリックすると外へ出る
+right click a dug trench to put the selected soldiers on its firing steps. the rest spread along the same trench	掘った塹壕を右クリックすると、選択中の兵を射撃段に就かせる。残りは同じ塹壕に沿って散らばる
+A STOREY UP, A STOREY DOWN, THE WHOLE BUILDING and THE ROOF pick which storey of a tall building you see and send soldiers to. they are on the INSIDE A BUILDING page of CONTROLS	「1階上」「1階下」「建物全体」「屋根」で、高い建物のどの階を見るか、どの階へ兵を送るかを選ぶ。「操作」の「建物内」のページにある
+in a skirmish a house asks first. GARRISON is free, and FORTIFY costs 20 supply	スカーミッシュでは家に入る前に聞かれる。「立てこもる」は無料、「要塞化」は補給20
+right click a house to send the selected soldiers in. they take the roof first, then the windows, the doors and the inside	家を右クリックすると、選択中の兵を中へ送る。まず屋根、次に窓、扉、中の順に就く
+FROM COVER	遮蔽から
+a wounded soldier being dragged fires his pistol at the nearest enemy within 24 m	引きずられている負傷兵は、24 m以内の一番近い敵に拳銃を撃つ
+when the fire is too heavy and the enemy too close, he pulls back to cover behind him, still facing the enemy	射撃が激しすぎて敵が近すぎる時は、敵の方を向いたまま後ろの遮蔽へ下がる
+now and then he steps a few metres out of cover for a burst. his plate says IN THE OPEN while he is out	時々、遮蔽から数メートル出て連射する。出ている間はプレートに「開けた所」と出る
+under fire he may fire blind over a low wall or round a corner or a tree, without looking. he never fires blind lying down or with a bolt action rifle	撃たれている時は、低い壁越しや角・木の陰から、見ずに盲撃ちすることがある。伏せている時とボルトアクション小銃では盲撃ちしない
+a soldier comes up to fire and goes back down. heavy fire keeps him down	兵は身を起こして撃ち、また隠れる。激しい射撃を受けると伏せたままになる
+with no cover in reach he fights where he stands	届く所に遮蔽が無ければ、その場で戦う
+a soldier stays in his cover for a while and moves only for much better cover, or at once when he is shot at from a side it does not hide	兵はしばらく遮蔽に留まり、ずっと良い遮蔽のためにしか動かない。遮蔽が隠さない側から撃たれた時はすぐ動く
+a window holds two soldiers	窓1つに兵2人まで
+walls, windows, trees, fallen trunks, trenches and wrecks are cover. a fighting vehicle is cover that moves with it, and a lorry is cover once it is a wreck	壁、窓、木、倒木、塹壕、残骸は遮蔽になる。戦闘車両は一緒に動く遮蔽で、トラックは残骸になってから遮蔽になる
+every soldier finds his own cover. he looks for it within 20 m, and for a trench within 32 m	各兵が自分で遮蔽を見つける。20 m以内の遮蔽、32 m以内の塹壕を探す
+WHO NEVER BREAKS	決して崩れない者
+NERVE	気力
+soldiers under your direct control stay where you put them and never break	直接指揮の兵は置いた場所に留まり、決して崩れない
+the wounded and soldiers in a vehicle never break either. neither do mortar crews, ATGM teams, snipers, spotters and special forces	負傷者と車両に乗った兵も崩れない。迫撃砲班、ATGM班、狙撃手、観測手、特殊部隊も同じ
+soldiers in a building, at its walls or in a doorway never break and never surrender. the room is fought out	建物の中、その壁際、戸口にいる兵は崩れず降伏もしない。その部屋は最後まで戦う
+a soldier under one of your orders holds where he is and does not run	あなたの命令の下にある兵はその場を守り、逃げない
+a soldier who breaks runs back to cover away from the enemy. lying down, he crawls back	崩れた兵は敵から離れて後ろの遮蔽へ走る。伏せていれば這って下がる
+soldiers of their own near them, a leader and their own vehicles steady them	近くの味方の兵、分隊長、味方の車両が兵を落ち着かせる
+heavy fire, his wounds, low ammunition, losses near him and enemies close by or around him can wear a soldier down until he breaks	激しい射撃、自分の負傷、弾薬不足、近くでの損害、近くや周りの敵が兵をすり減らし、やがて崩れさせる
+his plate shows UNDER FIRE, PINNED, NO AMMO and why he is lying down	プレートには「射撃を受けている」「釘付け」「弾切れ」と、伏せている理由が出る
+past a point he is PINNED. he stays down and fires blind until the fire eases	ある所を越えると「釘付け」になる。伏せたまま、射撃が弱まるまで盲撃ちする
+a machine gun on its bipod pins soldiers down the most. its rounds count from 7 m away	二脚を立てた機関銃が一番よく兵を釘付けにする。その弾は7 m離れていても効く
+every round that passes close to a soldier makes it harder for him to fire back. being hit shakes him more	兵の近くを弾が通るたびに撃ち返しにくくなる。当たるとさらに動揺する
+CLOSE QUARTERS	近接戦
+hand to hand fighting is rare. it starts only within 2 m, when neither soldier can fire or they had not seen each other	格闘はまれ。2 m以内で、どちらも撃てないか、互いに気付いていなかった時だけ始まる
+a house is cleared down to its last soldier	家は最後の1人まで掃討される
+at the door of a building the enemy holds, the grenade goes in first. a shut door is kicked open	敵が守る建物の扉では、まず手榴弾を投げ込む。閉じた扉は蹴り開ける
+within 7 m he fires short quick bursts	7 m以内では短く素早い連射をする
+inside a building a soldier reacts twice as fast to an enemy within 18 m, and he notices one within 8 m whichever way he faces	建物の中では、18 m以内の敵への反応が2倍速く、8 m以内の敵にはどちらを向いていても気付く
+under your direct control they throw only when you order it. THROW A GRENADE is on the ORDERS page of CONTROLS	直接指揮の兵は命令した時だけ投げる。「手榴弾を投げる」は「操作」の「命令」のページにある
+a soldier may throw a grenade back if it lands right by him with time left. most get away from it and get down	手榴弾がすぐ横に落ちて時間が残っていれば、投げ返すことがある。たいていは離れて伏せる
+a grenade goes off after 3.6 seconds. it does full damage within 3 m and none past 7 m	手榴弾は3.6秒で爆発する。3 m以内は最大のダメージで、7 mより外は無傷
+soldiers throw at an enemy they saw in the last few seconds who is behind cover. in a trench they throw along it, at an enemy 8 to 22 m away	兵は、数秒前に見た遮蔽の陰の敵に投げる。塹壕の中では、8〜22 m先の敵へ塹壕に沿って投げる
+every soldier carries one grenade. stretcher bearers carry none	兵はそれぞれ手榴弾を1個持つ。担架兵は持たない
+ON THEIR OWN	兵の自己判断
+WHEN A SOLDIER IS HIT	兵が撃たれた時
+a soldier knocked flat by a blast may lie still for a few seconds. the nearest soldier on his feet within 10 m comes and helps him up, or he gets up by himself after 6 seconds	爆風で吹き倒された兵は、数秒動かないことがある。10 m以内で立っている一番近い兵が来て助け起こすか、6秒たつと自分で起き上がる
+a soldier hit in an arm or a leg ties a dressing in cover when no enemy is near. it takes about 10 seconds and stops the bleeding	腕か脚を撃たれた兵は、近くに敵がいなければ遮蔽で包帯を巻く。約10秒かかり、出血が止まる
+a soldier just shot down drags himself on his back to cover a few metres away if he can	撃ち倒されたばかりの兵は、できれば数メートル先の遮蔽まで仰向けで這う
+his time stops while he is being treated or carried	手当てを受けている間と運ばれている間は、時間が止まる
+the ring under him pulses red, faster as his time runs out, and turns green while he is being treated	下の輪が赤く脈打ち、時間が尽きるほど速くなる。手当て中は緑になる
+a wounded soldier bleeds out in 104 seconds the first time he goes down, and sooner each time after that	負傷兵は、最初に倒れた時は104秒で失血死する。2回目以降は毎回それより早い
+under about half his health he walks hurt	体力が約半分を切ると、足を引きずって歩く
+a soldier has 100 health. at none he goes down wounded, and his plate says WOUNDED. a soldier riding on top of a vehicle is killed outright	兵の体力は100。0になると負傷して倒れ、プレートに「負傷」と出る。車両の上に乗っていた兵はその場で死ぬ
+YOUR PART	あなたの役目
+THE ROPE	ロープ
+THE SQUAD	分隊
+a soldier under your direct control goes through any fire, drags the wounded soldier back to where he started and treats him there	直接指揮の兵は、どんな射撃の中でも行き、負傷兵を出発した所まで引きずって戻り、そこで手当てする
+right click a wounded soldier and the nearest selected soldier goes for him at once	負傷兵を右クリックすると、選択中の一番近い兵がすぐに助けに行く
+once a rescuer has been hit going out, nobody runs out there again. a soldier throws a rope from cover instead, and up to three more help to pull the wounded soldier in	助けに出た兵が撃たれたら、もう誰もそこへは走らない。代わりに1人が遮蔽からロープを投げ、最大3人が手伝って負傷兵を引き寄せる
+in a building the rescue waits while an enemy is seen within 14 m of the wounded soldier	建物の中では、負傷兵から14 m以内に敵が見えている間、救助を待つ
+treatment takes 11.5 seconds, or about 6 for a medic. the soldier gets up with about half his health, shaken	手当ては11.5秒、衛生兵なら約6秒。兵は体力約半分で、動揺したまま起き上がる
+the rescuer drags him to cover within 15 m that is no nearer the enemy, and treats him there. with no cover near he treats him where he lies	救助した兵は、15 m以内で敵に近づかない遮蔽まで負傷兵を引きずり、そこで手当てする。近くに遮蔽が無ければ倒れている場所で手当てする
+the squad lays smoke when the way to the wounded soldier is open to the enemy	負傷兵までの道が敵から丸見えの時、分隊は煙を焚く
+a medic goes for the wounded from about twice as far as other soldiers	衛生兵は、他の兵の約2倍の距離から負傷兵を助けに行く
+a squad goes for its wounded once the enemy firing on him is held down. only a steady soldier goes, and the others cover him	分隊は、負傷兵を撃っている敵を抑え込んでから助けに行く。行くのは落ち着いた兵だけで、他の兵が援護する
+THE AMBULANCE	救急車
+STRETCHER BEARERS	担架兵
+select the tent and right click the ground to set its casualty point. right click it again to clear it	テントを選んで地面を右クリックすると、負傷者集合点を決める。もう一度右クリックで消す
+they fetch only the wounded, and an enemy within 9 m of a wounded soldier keeps them away	運ぶのは負傷者だけで、負傷兵の9 m以内に敵がいれば近づかない
+its two medics run out unarmed for the wounded within 170 m of the tent. the ambulance fires smoke toward the enemy while they are out	衛生兵2人が武器を持たずに、テントから170 m以内の負傷者のもとへ走る。出ている間、救急車は敵の方へ煙を撃つ
+TRAIN AMBULANCE on the tent panel buys an ambulance for 210 supply. it holds four wounded and waits at the casualty point of the tent	テントのパネルの「救急車を訓練」で、救急車を補給210で買う。負傷者4人を乗せられ、テントの負傷者集合点で待つ
+a body that has sunk into the ground is not fetched. BODIES & WRECKS in OPTIONS sets how long bodies stay	地面に沈んだ遺体は運ばない。遺体が残る時間は「オプション」の「遺体と残骸」で決める
+the dead are carried in too, and they come back as soldiers of the same kind	戦死者も運び込まれ、同じ種類の兵として戻ってくる
+after 30 seconds in the tent a wounded soldier walks out whole and goes back to his squad	テントで30秒たつと、負傷兵は元気になって出てきて分隊に戻る
+two bearers carry a stretcher. a bearer on his own borrows a rifleman nearby, or drags the wounded soldier by himself	担架は2人で運ぶ。1人だけの担架兵は近くの小銃兵を借りるか、1人で負傷兵を引きずる
+they do not fetch from a roof or deep water, or with an enemy within 11 m	屋上や深い水の中からは運ばず、11 m以内に敵がいる時も運ばない
+the bearers fetch the wounded and the dead of your side from up to 170 m from the tent. the wounded come first	担架兵は、テントから170 m以内の自軍の負傷者と戦死者を運ぶ。負傷者が先
+TRAIN MEDEVAC on the tent panel trains a stretcher bearer. a tent has up to three	テントのパネルの「医療搬送を訓練」で担架兵を訓練する。テント1つに3人まで
+WHO NEVER SURRENDERS	決して降伏しない者
+WHEN A SOLDIER SURRENDERS	兵が降伏する時
+soldiers under your direct control never surrender, and neither do mortar crews, ATGM teams, snipers, spotters and special forces	直接指揮の兵は決して降伏しない。迫撃砲班、ATGM班、狙撃手、観測手、特殊部隊も同じ
+nobody in a vehicle surrenders	車両に乗っている者は降伏しない
+nobody surrenders in a building, at its walls or in a doorway. the room is fought out	建物の中、その壁際、戸口では誰も降伏しない。その部屋は最後まで戦う
+a soldier out of ammunition, with no way to get more and an enemy within 45 m for a minute, surrenders too	弾が切れ、補給する手も無く、45 m以内に敵が1分間いた兵も降伏する
+up to two shaken soldiers near him give up with him	近くの動揺した兵が最大2人、一緒に投降する
+a soldier who can still fight fights on. one who has run once gives up the next time he breaks	まだ戦える兵は戦い続ける。一度逃げた兵は、次に崩れた時に投降する
+he can give himself up only to two enemies within 34 m, or to one within 10 m. while any soldier of his own side is in reach he is not trapped	投降できる相手は、34 m以内の敵2人か、10 m以内の敵1人だけ。味方の兵が誰か届く所にいる間は追い詰められていない
+a soldier who breaks and is trapped puts his hands up. he is trapped when the enemy is all round him, when he is cut off with few of his own beside him, when he is badly wounded, or when an enemy is within 10 m	崩れて追い詰められた兵は両手を上げる。追い詰められたとは、敵に囲まれた時、味方がほとんどいないまま孤立した時、重傷の時、10 m以内に敵がいる時
+FREEING A PRISONER	捕虜を解放する
+AFTER THE HANDS GO UP	両手を上げた後
+the generals free their own soldiers the same way	指揮官も同じやり方で自軍の兵を解放する
+right click one of your own soldiers with his hands up, and the nearest selected soldier goes to free him	両手を上げた自軍の兵を右クリックすると、選択中の一番近い兵が解放しに行く
+a soldier of his own side within 7 m cuts him loose, and so does a vehicle of his side within 9 m	7 m以内の味方の兵が縄を切って解放する。9 m以内の味方の車両でも解放される
+if nobody is near enough to give up to for 45 seconds, he picks up his rifle again	投降できる相手が45秒間近くにいなければ、また小銃を手に取る
+then the main base of his side shows on the map of his captors for 10 seconds, and INTEL LEAKED shows on their screen	すると、彼の陣営の本拠地が捕らえた側のマップに10秒間映り、その画面に「情報漏洩」と出る
+when he arrives, his captors gain supply and his own side loses the same. a higher rank is worth more, and aircrew most of all	着くと、捕らえた側は補給を得て、彼の陣営は同じだけ失う。階級が高いほど価値があり、航空機の乗員が一番高い
+he walks by himself to the nearest base of the side he gave up to	投降した相手の陣営の一番近い拠点まで自分で歩く
+the enemy stops firing at him at once, and his plate says CAPTURED	敵はすぐに彼を撃つのをやめ、プレートに「捕獲」と出る
+WHAT A RANK GIVES	階級で得られるもの
+EXPERIENCE	経験
+RANKS	階級
+a squad that has been together longer goes for its wounded sooner	長く一緒にいる分隊ほど、早く負傷兵を助けに行く
+soldiers within 14 m of an unhurt leader shake off fire faster	無傷の分隊長から14 m以内の兵は、射撃による動揺から早く立ち直る
+a squad that stays together is RAW at first, then FORMED, DRILLED, SEASONED and after 20 minutes HARDENED	一緒にいる分隊は最初「新兵」で、次に「編成済み」「訓練済み」「古参」、20分たつと「堅固」になる
+at the top rank his weapon jams a quarter as often	最高階級では、武器が詰まる頻度が4分の1になる
+a soldier of higher rank is quicker to react, to aim and to reload. he can keep his nerve longer, see farther and shake off fire sooner	階級の高い兵ほど、反応・照準・装填が速い。気力が長く持ち、遠くまで見え、射撃による動揺から早く立ち直る
+a leader earns a quarter of what his soldiers earn	分隊長は部下が得る経験の4分の1を得る
+reviving a wounded soldier earns experience for both of them	負傷兵を立ち直らせると、2人とも経験を得る
+a soldier earns experience for every enemy he puts down and every vehicle he destroys. a leader, a gunner, a marksman, a rocket gunner or a crewman is worth more	兵は敵を倒すたび、車両を破壊するたびに経験を得る。分隊長・射手・選抜射手・ロケット射手・乗員を倒すと多く得る
+the sniper starts as a SGT and his spotter as a CPL	狙撃手は「軍曹」から、観測手は「伍長」から始まる
+the REBELS rise from RECRUIT and FIGHTER to HARDENED, VETERAN and CHIEF	反乱軍は「新入り」「戦闘員」から「堅固」「ベテラン」「曹長」へ上がる
+the ranks of the West are PVT, PFC, CPL, SGT and SSG. the ranks of the East are PVT, EFR, JR SGT, SGT and SR SGT	西の階級は「二等兵」「一等兵」「伍長」「軍曹」「二等軍曹」。東の階級は「二等兵」「上等兵」「下級軍曹」「軍曹」「上級軍曹」
+soldiers gain experience as they fight, and there are five ranks	兵は戦いながら経験を積み、階級は5つ
