@@ -695,3 +695,18 @@ the sniper starts as a SGT and his spotter as a CPL	狙撃手は「軍曹」か�
 the REBELS rise from RECRUIT and FIGHTER to HARDENED, VETERAN and CHIEF	反乱軍は「新入り」「戦闘員」から「堅固」「ベテラン」「曹長」へ上がる
 the ranks of the West are PVT, PFC, CPL, SGT and SSG. the ranks of the East are PVT, EFR, JR SGT, SGT and SR SGT	西の階級は「二等兵」「一等兵」「伍長」「軍曹」「二等軍曹」。東の階級は「二等兵」「上等兵」「下級軍曹」「軍曹」「上級軍曹」
 soldiers gain experience as they fight, and there are five ranks	兵は戦いながら経験を積み、階級は5つ
+in a skirmish every side pays the same 700 supply for it, and no discount applies. in DEFEND it costs 1000	スカーミッシュではどの陣営も同じ補給700で、値引きは効かない。「防衛」では1000
+their reach is 42 to 250 m in every mode but FRONTLINES, where it is 80 to 1400 m	射程は「フロントライン」以外のどのモードでも42〜250 m。「フロントライン」では80〜1400 m
+DEFEND sells it as the AMMO DROP. in FRONTLINES it costs 750 supply and 2 MEN	「防衛」では「弾薬投下」として売っている。「フロントライン」では補給750、兵員2
+in FRONTLINES the MECH SQUAD is a fighting vehicle with its soldiers. it costs 1700 supply and 17 MEN, and there the cannon reaches 184 m and the missile 345 m	「フロントライン」の「機械化分隊」は、戦闘車両とその兵。補給1700、兵員17で、そこでは機関砲が184 m、ミサイルが345 m届く
+a tank shell that hits a BMP-3 destroys it. a Bradley takes two, or one from behind	戦車の砲弾が当たると BMP-3 は壊れる。ブラッドレーは2発、後ろからなら1発
+in a skirmish the missile reaches 194 m and one in four goes wide	スカーミッシュではミサイルは194 m届き、4発に1発は外れる
+the BMP-3 also has a 100 mm gun that reaches 150 m	BMP-3 は150 m届く100 mm砲も持つ
+it carries 4 missiles that reach 18 to 216 m. it fires them only when it has stopped, and it stands still while it guides one	18〜216 m届くミサイルを4発積む。撃つのは止まっている時だけで、誘導中は動かない
+the cannon reaches 115 m and fires 30 rounds before a 9 second reload. against armour it does half damage, so it takes 24 rounds into the front of a tank	機関砲は115 m届き、30発撃つと9秒の装填。装甲には半分のダメージなので、戦車の正面には24発要る
+in FRONTLINES a tank costs 1600 supply and 3 MEN. there its gun reaches 184 m at soldiers and 422 m at vehicles	「フロントライン」では戦車は補給1600、兵員3。そこでの主砲の射程は兵に184 m、車両に422 m
+four rockets on the front destroy a tank, three on the side or two from behind. a hit on the front can glance off	戦車は正面ならロケット4発、側面なら3発、後ろからなら2発で壊れる。正面への命中は弾かれることがある
+three shells into the front destroy a tank, two on the side or one from behind	戦車は正面なら砲弾3発、側面なら2発、後ろからなら1発で壊れる
+the main gun reaches 115 m at soldiers and buildings and 264 m at vehicles. the machine gun beside it reaches 115 m	主砲は兵と建物に115 m、車両に264 m届く。横の機関銃は115 m届く
+in a skirmish artillery and rockets reach twice as far as in the other modes	スカーミッシュでは、砲・ロケットの射程が他のモードの2倍
+he is killed outright by a direct hit from a mortar bomb, a rocket, a missile, a tank or artillery shell or a bomb	迫撃砲弾・ロケット・ミサイル・戦車や砲の砲弾・爆弾が直撃すると即死する
