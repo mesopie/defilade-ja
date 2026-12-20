@@ -1,7 +1,7 @@
 # Defilade 日本語化mod
 
 [Defilade](https://store.steampowered.com/app/5246700/) を日本語で遊べるようにする非公式modです。
-メニュー・ヘルプ・ユニットの説明・兵士の掛け声など、ゲーム内の英文約6400行を日本語にします。
+メニュー・ヘルプ・ユニットの説明・ゲーム内 Wiki・兵士の掛け声など、ゲーム内の英文を日本語にします。
 
 *Unofficial Japanese translation mod for Defilade (Windows). Download the zip from Releases, close the game and run `install.bat`.*
 
@@ -14,10 +14,13 @@
 - 設定画面の言語の行(ENGLISH / 简体中文)に「日本語」が追加されるので、英語・中国語との切り替えはそこでできます。
 - ゲームが自動で見つからない場合は、PowerShell で `install.ps1 -GameDir "D:\...\steamapps\common\Defilade"` のようにフォルダを指定してください。
 
-## ゲームが更新されたら
+## ゲームが更新されたら(mod も更新してください)
 
-Steam がゲームを更新すると、mod の DLL が元に戻って英語に戻ることがあります。
-その時はもう一度 `install.bat` を実行してください(新しい版の訳が出ていれば先にそちらを入れてください)。
+Defilade はアップデートが頻繁にあり、そのたびに mod の DLL が元に戻って英語に戻ったり、新しく増えた文が英語のまま出たりします。
+mod もゲームの更新に合わせて訳を足していくので、**ゲームが更新されたら、その都度 mod も更新してください。**
+
+- ゲームを閉じて、展開したフォルダの `update.bat` をダブルクリックします。新しい版があれば自動でダウンロードして入れ直し、無ければ今の版を入れ直します(英語に戻った時もこれで直ります)。
+- `update.bat` が入っていない古い版をお使いの方は、一度だけ [Releases](../../releases/latest) から最新の zip を取り直してください。
 
 ## 外す
 

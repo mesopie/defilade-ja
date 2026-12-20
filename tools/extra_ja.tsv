@@ -36,3 +36,83 @@ REPORTS	レポート
 SPACE	スペース
 Took %d men	兵 %d 人を奪った
 Took %d man	兵 %d 人を奪った
+# 2026-12-20 v0.1.256 のセーブ機能。試合を始めて一時停止メニューから保存・上書き・読み込み・削除・破損の復旧まで流して集めた
+SAVED GAMES	セーブデータ
+SAVE GAME	セーブ
+LOAD GAME	ロード
+SAVE AS A NEW SAVE	新しいセーブとして保存
+OR SAVE OVER	または上書き
+SAVE OVER	上書き保存
+PRESS AGAIN TO SAVE OVER	もう一度押すと上書き
+PRESS AGAIN TO DELETE	もう一度押すと削除
+PRESS AGAIN TO RECOVER	もう一度押すと復旧
+RECOVER PREVIOUS SAVE	1つ前のセーブを復旧
+SAVE AND LOAD	保存してからロード
+LOAD WITHOUT SAVING	保存せずにロード
+SAVING ...	保存中...
+SAVED · %s	保存しました · %s
+DELETED.	削除しました。
+RECOVERED.	復旧しました。
+SAVING THIS BATTLE FIRST ...	先にこの戦闘を保存中...
+loading the saved battle ...	セーブした戦闘を読み込み中...
+a name for this save (or leave it, and the mode names it)	セーブの名前(空欄ならモード名になります)
+Nothing saved yet. Press ESC in a Skirmish, Sandbox, Frontlines or Defend battle and choose SAVE GAME.	まだセーブがありません。スカーミッシュ・サンドボックス・フロントライン・防衛の戦闘中にESCを押し、「セーブ」を選んでください。
+Nothing saved yet. Give this battle a name, or leave it blank, and save it.	まだセーブがありません。この戦闘に名前を付けるか、空欄のまま保存してください。
+Save this battle as a new save, or choose one below to save over it.	この戦闘を新しいセーブとして保存するか、下から選んで上書きします。
+Choose a save, then LOAD. The battle opens paused, exactly where it was saved.	セーブを選んで「読み込む」を押してください。戦闘は保存した時点から、一時停止した状態で始まります。
+Leave this battle for the save? What has happened since it was last saved is lost unless it is saved now.	この戦闘を離れてセーブを読み込みますか? 今保存しないと、最後に保存してからの内容は失われます。
+Save over %s (%s)? What it holds now is replaced by this battle.	%s (%s) に上書きしますか? 今の中身はこの戦闘に置き換わります。
+Delete %s (%s)? It cannot be brought back.	%s (%s) を削除しますか? 元には戻せません。
+Bring back the copy of %s saved before the damaged one? The damaged copy is set aside.	%s の、破損する1つ前のセーブを復旧しますか? 破損した方は別に取っておきます。
+THIS SAVE CANNOT BE LOADED: %s.	このセーブは読み込めません: %s
+THIS SAVE CANNOT BE LOADED: TRUNCATED.	このセーブは読み込めません: ファイルが途中で切れています。
+DAMAGED · CANNOT BE OPENED	破損 · 開けません
+NEWEST DAMAGED · %s · %s · %s · %s · TODAY %s	最新が破損 · %s · %s · %s · %s · 今日 %s
+NEWEST DAMAGED · %s · %s · %s · %s · YESTERDAY %s	最新が破損 · %s · %s · %s · %s · 昨日 %s
+NEWEST DAMAGED · %s · %s · %s · TODAY %s	最新が破損 · %s · %s · %s · 今日 %s
+NEWEST DAMAGED · %s · %s · %s · YESTERDAY %s	最新が破損 · %s · %s · %s · 昨日 %s
+NEWEST DAMAGED · %s	最新が破損 · %s
+%s · %s · %s · %s · TODAY %s	%s · %s · %s · %s · 今日 %s
+%s · %s · %s · %s · YESTERDAY %s	%s · %s · %s · %s · 昨日 %s
+%s · %s · %s · TODAY %s	%s · %s · %s · 今日 %s
+%s · %s · %s · YESTERDAY %s	%s · %s · %s · 昨日 %s
+%s · %s · TODAY %s	%s · %s · 今日 %s
+%s · %s · YESTERDAY %s	%s · %s · 昨日 %s
+%s · %s · %s · played %s	%s · %s · %s · プレイ時間 %s
+%s · %s · played %s	%s · %s · プレイ時間 %s
+%s · played %s	%s · プレイ時間 %s
+%s · %s · %s · played %s · damaged: no copy of it can be read	%s · %s · %s · プレイ時間 %s · 破損: 読み込めるデータが残っていません
+%s · %s · played %s · damaged: no copy of it can be read	%s · %s · プレイ時間 %s · 破損: 読み込めるデータが残っていません
+%s · played %s · damaged: no copy of it can be read	%s · プレイ時間 %s · 破損: 読み込めるデータが残っていません
+%s · %s · %s · played %s · its newest copy is damaged; the one before it can be brought back	%s · %s · %s · プレイ時間 %s · 最新のデータが破損。1つ前のものを復旧できます
+%s · %s · played %s · its newest copy is damaged; the one before it can be brought back	%s · %s · プレイ時間 %s · 最新のデータが破損。1つ前のものを復旧できます
+%s · played %s · its newest copy is damaged; the one before it can be brought back	%s · プレイ時間 %s · 最新のデータが破損。1つ前のものを復旧できます
+Skirmish RTS	スカーミッシュRTS
+Sandbox	サンドボックス
+Frontlines	フロントライン
+# 同じ巡回で見つかった、以前からの訳し残し
+START HERE	ここから始める
+Draw on the map for your team (right click puts it away)	チームに見せる線をマップに描く(右クリックで終了)
+Wipe your own lines off the map (BACKSPACE: your last one)	自分の描いた線をマップから消す(BACKSPACE: 最後の1本)
+Flies from the back corner of the pit, below the lip	陣地の奥の隅、縁より低い所からドローンを飛ばす
+A tube in the middle of the pit, fed from the outpost's own crates; it never walks back for rounds	陣地の中央に迫撃砲1門。前哨の弾薬箱から補給し、弾を取りに戻ることはない
+On the glasses at the front: sees 150 m, and the mortar falls tighter on what he has eyes on	前方で双眼鏡を構える。150 m 先まで見え、見ている目標には迫撃砲がより正確に落ちる
+Runs from the base and mans one of the outpost's two guns	拠点から走って来て、前哨の機関銃2挺のうち1挺に就く
+%s IS OURS	%s を確保した
+OUR FOB STANDS IN IT	自軍のFOBが建っている
+THE TUTORIAL SHOWS THIS AGAIN	チュートリアルでもう一度見られる
+%d MEN  %d VEH	兵 %d 人  車両 %d 両
+x2 A BUDDY	相棒 x2
+%s · %s KM · %s CITY · %s TOWN · %s RIVER	%s · %s KM · 都市 %s · 町 %s · 川 %s
+%s · %s KM · %s CITY · %s TOWN · %s RIVERS	%s · %s KM · 都市 %s · 町 %s · 川 %s
+%s · %s KM · %s CITY · %s TOWNS · %s RIVER	%s · %s KM · 都市 %s · 町 %s · 川 %s
+%s · %s KM · %s CITY · %s TOWNS · %s RIVERS	%s · %s KM · 都市 %s · 町 %s · 川 %s
+%s · %s KM · %s CITIES · %s TOWN · %s RIVER	%s · %s KM · 都市 %s · 町 %s · 川 %s
+%s · %s KM · %s CITIES · %s TOWN · %s RIVERS	%s · %s KM · 都市 %s · 町 %s · 川 %s
+%s · %s KM · %s CITIES · %s TOWNS · %s RIVER	%s · %s KM · 都市 %s · 町 %s · 川 %s
+%s · %s KM · %s CITIES · %s TOWNS · %s RIVERS	%s · %s KM · 都市 %s · 町 %s · 川 %s
+CODE  %s	コード  %s
+OVERCAST	曇り
+MAIN FOB	主FOB
+AIRFIELD  AIR %s	飛行場  航空 %s
+BEFORE LOADING	ロード前
