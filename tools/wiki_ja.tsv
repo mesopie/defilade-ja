@@ -710,3 +710,9 @@ three shells into the front destroy a tank, two on the side or one from behind	�
 the main gun reaches 115 m at soldiers and buildings and 264 m at vehicles. the machine gun beside it reaches 115 m	主砲は兵と建物に115 m、車両に264 m届く。横の機関銃は115 m届く
 in a skirmish artillery and rockets reach twice as far as in the other modes	スカーミッシュでは、砲・ロケットの射程が他のモードの2倍
 he is killed outright by a direct hit from a mortar bomb, a rocket, a missile, a tank or artillery shell or a bomb	迫撃砲弾・ロケット・ミサイル・戦車や砲の砲弾・爆弾が直撃すると即死する
+Your hand on the gun: the turret follows the pointer and a left-click fires one round there. The right button still drives. Press it again or ESC to give the gun back to the crew.	砲を自分の手で: 砲塔がカーソルを追い、左クリックでそこへ1発撃つ。右ボタンは今まで通り移動。もう一度押すかESCで砲を乗員に戻す。
+VEHICLES: DIRECT FIRE	車両: 直接射撃
+No key needed to reverse one: right-drag from the vehicle itself and it backs up along the line you draw. Or hold it and right-click behind your vehicles: they reverse to that spot. Hold it and right-drag to draw the way back. Tap it twice and they reverse out along their own tracks.	後退にキーは要らない: 車両から右ドラッグすると、描いた線に沿って下がる。または押したまま車両の後ろを右クリックすると、そこまで後退する。押したまま右ドラッグで戻る道を描く。2回押すと自分の轍をたどって後退する。
+or any vehicle: it reverses along the line you draw	どの車両でも: 描いた線に沿って後退する
+RIGHT-DRAG A TANK	戦車を右ドラッグ
+it needs no building and no research. it costs 1700 supply for the East and 1900 for the REBELS, paid when you aim, and at most three are in the air at once	建物も研究も要らない。補給は東側1700、反乱軍1900で、狙った時に払う。同時に飛べるのは3機まで

@@ -19,6 +19,11 @@ var L: GDScript
 var dir := ""
 var font: FontFile
 var _buttons: Array[Button] = []
+# チュートリアルの教官(res://scripts/ui/coach.gd)の字幕は、英文を1語ずつ音声に合わせて自前で描き、
+# 訳を引かない。cap_words / cap_chunks を訳文に差し替える(_process)。
+var _coaches: Array[Node] = []
+var _cap_mine: Array = []
+const CAP_CHARS := 30
 
 func _ready() -> void:
 	process_mode = Node.PROCESS_MODE_ALWAYS
@@ -37,6 +42,7 @@ func _ready() -> void:
 		return
 	font = _load_font()
 	get_tree().node_added.connect(_on_node_added)
+	process_priority = 1000  # ゲームが字幕を入れたのと同じフレームのうちに差し替える
 	if _wanted():
 		# ゲーム側の Language.boot() より後に効かせる
 		await get_tree().process_frame
@@ -130,6 +136,9 @@ func _font_on() -> void:
 # --- 設定画面の言語の行に「日本語」を足す ---
 
 func _on_node_added(n: Node) -> void:
+	var sc := n.get_script() as Script
+	if sc != null and sc.resource_path.ends_with("ui/coach.gd") and "cap_words" in n:
+		_coaches.append(n)
 	if n is Button and n.has_meta("lang") and String(n.get_meta("lang")) == String(L.LANGS[-1]["id"]):
 		_add_button.call_deferred(n)
 
@@ -177,6 +186,102 @@ func _relight(row: Node) -> void:
 		if c is Button and c.has_meta("lang"):
 			bs.append(c)
 	LanguageRow._light(bs)
+
+# --- 教官の字幕 ---
+
+func _process(_dt: float) -> void:
+	if _coaches.is_empty() or L == null or L.current != ID:
+		return
+	for c: Node in _coaches.duplicate():
+		if not is_instance_valid(c):
+			_coaches.erase(c)
+		else:
+			_coach_caption(c)
+
+func _coach_caption(c: Node) -> void:
+	var words: Array = c.get("cap_words")
+	if words.is_empty() or words == _cap_mine:
+		return
+	var en := []
+	for w: Dictionary in words:
+		en.append(String(w.get("w", "")))
+	var line := " ".join(en)
+	var ja := String(tr(line))
+	if ja == line:
+		return
+	# 日本語のかたまりは、英文の同じ割合の位置にある語の時刻に出す(声に合わせる)
+	var chunks: Array = c.get("cap_chunks")
+	var at: Array[float] = []
+	var total := 0
+	for w: String in en:
+		at.append(float(total))
+		total += w.length() + 1
+	var pieces := _ja_pieces(ja)
+	var nw := words.duplicate()
+	nw.clear()
+	var nc := chunks.duplicate()
+	nc.clear()
+	var done := 0
+	for i in pieces.size():
+		var want := float(done) / ja.length() * total
+		var k := 0
+		while k + 1 < at.size() and at[k + 1] <= want:
+			k += 1
+		var t := float(words[k].get("t", 0.0))
+		if not nw.is_empty():
+			t = maxf(t, float(nw[-1]["t"]) + 0.05)
+		nw.append({"w": pieces[i], "t": t, "d": 0.07})
+		done += pieces[i].length()
+		if not chunks.is_empty() and chunks[0] is PackedInt32Array:
+			nc.append(PackedInt32Array([i]))
+		else:
+			nc.append([i])
+	c.set("cap_words", nw)
+	c.set("cap_chunks", nc)
+	var lay: Variant = c.get("_cap_layout")
+	if lay is Dictionary or lay is Array:
+		lay.clear()
+	_cap_mine = nw
+
+# 訳文を句読点で、1つが CAP_CHARS 文字以内のかたまりに分ける(日本語は語の間に空白が無いので、かたまり1つを1語として渡す)。
+# 句読点の間が長すぎる時は、真ん中に近い助詞の後ろで切る
+func _ja_pieces(s: String) -> Array[String]:
+	var parts: Array[String] = []
+	var cur := ""
+	for ch in s:
+		cur += ch
+		if ch in "、。!?！？":
+			parts.append(cur)
+			cur = ""
+	if cur != "":
+		parts.append(cur)
+	var small: Array[String] = []
+	for p in parts:
+		_ja_cut(p, small)
+	var out: Array[String] = []
+	var acc := ""
+	for p in small:
+		if acc != "" and acc.length() + p.length() > CAP_CHARS:
+			out.append(acc)
+			acc = ""
+		acc += p
+	if acc.strip_edges() != "":
+		out.append(acc.strip_edges())
+	return out
+
+func _ja_cut(p: String, out: Array[String]) -> void:
+	if p.length() <= CAP_CHARS:
+		out.append(p)
+		return
+	var best := -1
+	for i in range(2, p.length() - 2):
+		if p[i - 1] in "をにがはでとものへ" and not (p[i] in "、。ぁぃぅぇぉっゃゅょーをにがはでとも"):
+			if best < 0 or absi(i - p.length() / 2) < absi(best - p.length() / 2):
+				best = i
+	if best < 0:
+		best = p.length() / 2
+	_ja_cut(p.substr(0, best), out)
+	_ja_cut(p.substr(best), out)
 
 func _exit_tree() -> void:
 	if L != null and L.audit and not L.missed.is_empty():
