@@ -716,3 +716,21 @@ No key needed to reverse one: right-drag from the vehicle itself and it backs up
 or any vehicle: it reverses along the line you draw	どの車両でも: 描いた線に沿って後退する
 RIGHT-DRAG A TANK	戦車を右ドラッグ
 it needs no building and no research. it costs 1700 supply for the East and 1900 for the REBELS, paid when you aim, and at most three are in the air at once	建物も研究も要らない。補給は東側1700、反乱軍1900で、狙った時に払う。同時に飛べるのは3機まで
+ARMY CAP, on the seats page, is the largest army each player can have. it is OFF unless you set one, and a cap reads like 150 EACH · 300 TOTAL	「軍の上限」(席のページ)は、各プレイヤーが持てる軍の最大。決めなければオフで、決めると「150 EACH · 300 TOTAL」のように出る
+with a cap set, ARMY on the top bar counts your army against it. each soldier counts 1 and each vehicle 2	上限を決めると、上のバーの「軍」は上限に対する今の軍の大きさを数える。兵は1人1、車両は1台2と数える
+ARMY CAP on the seats page sets how big an army can get. it is OFF unless you set one	席のページの「軍の上限」で、軍がどこまで大きくなれるかを決める。決めなければオフ
+the work stops while the enemy is in the base, and slips back when nobody is at it	敵が拠点に入っている間は作業が止まり、誰も作業していないと少しずつ戻る
+a building that stands is taken down by your soldiers. press PULL DOWN on it twice or right drag over it, then select some and right click the building. up to half its price comes back when it is gone	建っている建物は兵が取り壊す。「取り壊す」を2回押すか建物の上を右ドラッグし、兵を選んで建物を右クリックする。無くなると値段の最大半額が戻る
+right drag over your own work to take it back. you get the full price back while it is only staked out	自分の建設の上を右ドラッグすると取り消せる。杭を打っただけの間は全額が戻る
+right drag over your own work to take it back. a tower, a bunker or a tank trench that stands needs your soldiers for it, as a building does	自分の建設の上を右ドラッグすると取り消せる。建っている塔・バンカー・戦車壕は、建物と同じく兵に取り壊させる
+zoomed far out, where you see only the marks, a click and a box take whole squads	マークしか見えないほど遠くへズームアウトすると、クリックでも枠でも分隊ごと選ぶ
+the two soldiers of an ATGM or a mortar are one unit. a click on either selects both	ATGMや迫撃砲の2人は1つのユニット。どちらをクリックしても2人とも選ぶ
+double click a mark on the battlefield to select every unit of the same kind on the screen	戦場のマークをダブルクリックすると、画面上の同じ種類のユニットをすべて選択する
+SHIFT or CTRL and a click adds one or takes him out	SHIFTかCTRL+クリックで1つ加える/外す
+drag a box to select the soldiers and vehicles inside it	枠をドラッグすると、枠の中の兵と車両を選択する
+click a squad on the list at the top left, or its mark on the battlefield, to select the whole squad. a double click on one of its soldiers does the same	左上の一覧の分隊か、戦場のそのマークをクリックすると分隊全体を選ぶ。分隊の兵1人をダブルクリックしても同じ
+click a soldier or a vehicle to select only that one. your orders go to him alone and the rest of his squad carries on	兵か車両をクリックすると、それだけを選ぶ。命令はその1つだけに行き、分隊の残りはそのまま動く
+-  /  KEYPAD -	-  /  テンキー -
++  /  KEYPAD +	+  /  テンキー +
+an enemy general with next to nobody left gives the match up. it holds no flag and one base at most then, and has a handful of soldiers against your army for three minutes	兵がほとんど残っていない敵指揮官は試合を諦める。旗が1本も無く、拠点は多くて1つ、あなたの軍に対してほんの数人という状態が3分続いた時
+to repair a building, right click it with an engineer held. on a damaged vehicle, hold the right mouse button. the whole squad goes	建物を直すには、工兵を持った状態でそれを右クリックする。壊れた車両なら右ボタンを押したままにする。分隊全員が行く
